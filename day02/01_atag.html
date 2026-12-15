@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>atag</title>
+</head>
+<body>
+    <!-- 
+    a tag 
+    - 다른 페이지로 이동을 하는 태그 
+    - 쌍태그 안의 글자를 클릭하면 이동하게 됨
+    - href="이동 url"
+        1. 이동할 url, 값이 없다면 헌재 페이지에서 새로고침
+        2. 속성값에 http:// url로 인식, 없으면 파일로 인식 > 내 폴더 안에서 파일을 검색
+        3. tel : 전화번호 연결 주로 모바일에서 사용 
+        4. mailto : email로 연결
+    - target 
+        1. _self, _blank, _parent, _top
+        2. _self : 기본값, 현재화면에서 링크를 열어주세요
+        3. _blank : 새창에서 링크를 열어주세요
+        4. _parent : 부모창에서 링크를 열어주세요
+            - ex) 결제창 : 결제가 완료되면 내용을 반영하여 본래의 창이 열림
+        5. _top : 최고 조상의 창에서 링크를 열어주세요
+            - ex) 팝업이 많이 열리고, 그중 원하는 서버를 본래의 창에서 열어줄 때 사용
+                  부모x, 자식x, self와 동일하게 사용됨
+    - download
+        1. 파일을 다운로드 할 때 사용
+        2. href 속성에 파일의 경로가 있고, download 속성을 추가하면 해당 파일을 다운로드
+    
+    -->
+    <a href="">이 글자를 클릭하세요(href="")</a><br>
+    <a href="http://naver.com">네이버로 이동(기본값은 self)</a><br>
+    <a href="http://naver.com" target="_blank">네이버로 이동 _blank</a><br>
+    <!-- 파일이 없으면 연결이 안됨 error -->
+    <a href="../day01/07_exam03.html">파일로 인식해서 파일로 이동</a><br>
+    <!-- download="파일명" 파일명이 없으면 기존 파일명과 같은 이름으로 다운로드 -->
+    <a href="../day01/07_exam03.html" download="test.html">파일 다운로드</a><br>
+    <a href="tel:+820101111111111">전화로 연결</a><br>
+    <a href="mailto:gh222222@naver.com">메일로 문의하기</a>
+</body>
+</html>

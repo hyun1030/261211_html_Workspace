@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>color</title>
+    <style>
+        .box { width: 300px; height:100px; 
+            background-image: linear-gradient(135deg in oklch, oklch(98.82% 0.0580 108.27) 0.0%, oklch(96.46% 0.0965 103.00) 14.3%, oklch(85.04% 0.0951 57.56) 28.6%, oklch(74.41% 0.1555 29.03) 42.9%, oklch(65.35% 0.2163 20.57) 57.1%, oklch(57.87% 0.2287 20.57) 71.4%, oklch(53.15% 0.2136 24.80) 85.7%, oklch(48.03% 0.1957 27.97) 100.0%);
+            text-align: center; line-height:100px; /*글자의 높이를 늘려서 가운데로 맞춤*/
+            color:antiquewhite; border: 1px solid #111; box-sizing: border-box;
+
+        }
+
+        .box2 { width:300px; height: 200px; margin-top: 20px;
+            background: linear-gradient(45deg in oklch, oklch(81.10% 0.0992 248.20) 0.0%, oklch(83.79% 0.0931 236.68) 25.0%, oklch(85.88% 0.0768 241.59) 50.0%, oklch(86.67% 0.0649 267.31) 75.0%, oklch(86.22% 0.0799 306.32) 100.0%);
+            text-align: center; padding: 85px 0 85px 0; box-sizing: border-box;
+            color: #444; border : 1px dashed #db0da8; font-weight: 700;
+        
+        }
+
+            
+    </style>
+</head>
+<body>
+    <!--
+    색상관련 속성
+    - color : 글자색
+    - background-color: 배경색 
+    - border-color: 테두리색
+    
+    색상을 지정하는 방법
+    - 이미 지정된 이름을 사용하는 방법 : red, yellow, green 등
+    - 색상코드표를 이용하는 방법 : 16진수 색상 코드
+    - 색상 팔레트 이용 방법
+      rgb(0,0,0) : 코드를 이용
+      rgba(0,0,0,0) : a 투명도 0~1 (0.5 반투명)
+      그라디언트 : 여러 색상을 조합 (제공사이트 참고)
+      
+      border-color : 선 색
+      - 선 두께, 선 모양, 선 색 > 한 셋트로 설정
+      border : 두께 모양 색
+      border : 두께
+      border-style : 모양
+      border-color: 색
+      
+    -->
+      <div class="box">글자색</div>
+      <div class="box2">test</div>
+</body>
+</html>

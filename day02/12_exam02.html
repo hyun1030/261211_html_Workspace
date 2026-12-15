@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exam02</title>
+    <style>
+        .naver{ width:100px; height: 50px; color:#83ff98; 
+        background-color: #eef866;}
+        .go{ width:100px; height:50px; color:rgb(87, 3, 3);
+        background-color: #ff5959;}
+        .go > a {color:#fffccc;}
+
+        a {text-decoration: none;}
+        a:hover {text-decoration: underline;}
+        a:link {color: #111; /*클릭 전*/}
+        a:visited {color: #008521; /*클릭 후*/}
+
+        .naver1 a{ color: #35ff89; }
+        .google1 a{ color: #fff111;}
+        .you1 a{ color:#ff8c40;}
+    </style>
+</head>
+<body>
+    <a href="http://naver.com" target="_blank">
+        <div class="naver">naver</div>
+    </a>
+    <div class="go">
+        <a href="http://google.com" target="_blank" >google</a>
+    </div>
+
+    <!-- naver, google, youtube div를 만들어 각 사이트에 연결되게 하고
+         각자 글자색 다르게 만들어주기
+    -->
+    <div class="naver1">
+        <a href="http://naver.com" target="_blank">네이버</a>
+    </div>
+
+    <div class="google1">
+        <a href="http://google.com" target="_blank">구글</a>
+    </div>
+
+    <div class="you1">
+        <a href="http://youtube.com" target="_blank">유튜브</a>
+    </div>
+
+    <style>
+        ol>li:nth-child(even) {color: blue;}
+        ol>li:nth-child(3n) {color:brown;}
+        ol>li:first-child, li:last-child{ font-weight: 700;}
+    </style>
+
+    <ol>
+        <li> hello css!! </li>
+        <li> hello css!! </li>
+        <li> hello css!! </li>
+        <li> hello css!! </li>
+        <li> hello css!! </li>
+        <li> hello css!! </li>
+        <li> hello css!! </li>
+        <li> hello css!! </li>
+        <li> hello css!! </li>
+        <li> hello css!! </li>
+    </ol>
+
+</body>
+</html>

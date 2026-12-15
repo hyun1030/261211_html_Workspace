@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>table tag</title>
+</head>
+<body>
+    <!-- 
+    table : 표를 만들 때 사용 (표 전체박스)
+    tr : 행 (한 행을 의미)
+    th/td : 열 (한 칸을 의미)
+    th : 헤더 열 (가운데정렬, 굵은 글씨)
+    3*4 테이블 생성
+    tr > 3개
+    td > 12개
+
+    모양은 css 지정 크기, 색, 선, 두께, 정렬 전부
+
+    caption : 표제목
+    html5 부터 시멘틱 태그 개념 생성
+
+    div > 네모박스 90% id로 구분
+    의미를 지정하여 tag생성 > 시맨틱태그
+
+    thead / tbody / tfoot > thead / tbody 자동으로 잡힘
+
+    - 병합 
+    colspan : 열병합(가로) / rowspan : 행병합(세로)
+    -->
+    <table border="1">
+        <tr>
+            <th>번호</th>
+            <th>이름</th>
+            <th>점수</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>홍길동</td>
+            <td>78</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>김영이</td>
+            <td>66</td>
+        </tr>
+    </table>
+
+    <!-- 시맨틱 웹 형태 -->
+    <table border="1" width="50%">
+        <thead>
+            <tr>
+                <th>번호</th>
+                <th>이름</th>
+                <th>점수</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>hong</td>
+                <td>78</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>kim</td>
+                <td>66</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>lee</td>
+                <td>50</td>
+            </tr>
+        </tbody>
+            
+        <tfoot>
+            <tr>
+                <td colspan="2">sum</td>
+                <td>x</td>
+                <td>000</td>
+            </tr>
+        </tfoot>
+    </table>
+
+    
+</body>
+</html>

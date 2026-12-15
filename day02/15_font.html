@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>font</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <style>
+        @font-face {
+            font-family: Outfit-VariableFont_wght;
+            src: url(../font/Outfit/Outfit-VariableFont_wght.ttf);
+            
+        }
+        @font-face {
+            font-family: Monofett-Regular;
+            src: url(../font/Monofett/Monofett-Regular.ttf);
+        }
+
+        .font{ font-family: "Outfit", sans-serif;
+            font-optical-sizing: auto;
+            font-size: 30px; font-weight: 700; font-style :italic;
+            text-decoration: line-through; 
+        }
+        
+        .font2{ font-family: Monofett-Regular; font-weight: 400; font-size: 30px;}
+       
+
+
+    </style>
+</head>
+<body>
+    <!-- 
+    font 지정
+    - 글꼴 / 크기 / 스타일 / 굵기
+    - font-family : 폰트 지정 브라우저마다 지원하는 폰트와 안하는 폰트 언어마다 다름
+      폰트묶음으로 지정 지정하려는 폰트를 , 나열
+      한글 폰트인경우, 한글이름과 영문이름 같이 사용
+      마지막 폰트는 serif
+      폰트명을 쓸 때 "" 안씀 띄어쓰기가 있으면 ""로 묶어야 함
+      굴림, "맑은 고딕"
+    - font-size : 글자크기
+    - font-style : 밑줄, 기울림꼴, 취소선...
+    - font-weight :  폰트 굵기 100~900 100단위로 지정 (700 굵게 정도)
+    폰트를 지정할 수 있는 사이트
+
+    -->
+    <div class="font">Hello CSS World !!</div>
+    <div class="font2">Hello CSS World !!</div>
+</body>
+</html>

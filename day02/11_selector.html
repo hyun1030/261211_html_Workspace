@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>selector</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        p {
+            font-style :italic; /*기울꼴*/
+        }
+        .a {
+            color :blueviolet;
+        }
+
+        #p {
+            color:brown;
+        }
+        p:hover{
+            text-decoration: underline;
+        }
+        body > p {
+            /*부모자식관계*/
+        }
+        html p{
+            /*조상자손관계*/
+        }
+        p#p{
+            /*p태그 중 아이디가 p인 요소*/
+        }
+    </style>
+</head>
+<body>
+    <p class="a" id="p">hello</p>
+    <p class="a">hello</p>
+    <p class="a">hello</p>
+    <p>hello</p>
+    <p>hello</p>
+    <img src="../image/강아지.jpg" alt="강아지">
+
+
+    <!-- 
+    selector(선택자)
+    - 스타일의 대상이 되는 요소(태그요소 : 엘리먼트 element)를 선택하게 하는 방법
+    - id 선택자 : #아이디명 > 한 html 안에 1개, 0개
+    - class 선택자 : .클래스명 > 여러개 가능
+      (한 element에 여러개의 클래스 가능) 다른 태그들과 중복가능
+      같은 클래스는 같은 스타일의 영향을 받음
+
+    - tagName 선택자 : 태그명 (같은 태그들은 같은 스타일의 영향을 받음)
+    - 가상 클래스 선택자 : 가상클래스명
+      어떤 조건이나 상황에서 스타일을 적용하도록 만든 선택자
+      앞에 대상선택자가 나오고 뒤에 가상선택자를 선택
+      :hover - 앞의 대상자가 마우스를 올렸을 떄 적용
+      :focus - 앞의 대상자가 포커스를 받으면 적용
+      :nth-child(a) / :nth-of-type(a) :  앞의 대상자의 a번째 요소 선택
+        1. 첫번째 요소
+        even : 짝수번째 요소
+        odd : 홀수번째 요소
+        2n, 3n, 5n : 배수 요소
+        3n-1 : 3의 배수에서 -1(연산도 가능함)
+    -->
+    <!-- 
+    선택자 조합
+    - 여러 선택자를 이용하여 요소를 선택 
+    - 자식 관계 : > 
+      부모 선택자 > 자식 선택자 (table > tbody > tr > td)
+      부모 선택자는 바로 위에 있는 부모를 뜻함
+
+    - 자손 관계 : 공백
+      조상선택자 자손선택자 (table td)
+      조상선택자는 부모도 포함
+
+    - 형제 관계 : 선택자를 붙여서 나열
+      선택자1선택자2
+      선택자1과 선택자2 모두 만족하는 요소
+      #p.a (id=p, 클래스:a) / p.hong / divp(x) / .hongp(x)
+
+    - 안되는 조합
+      붙여썼을 때 발생되는 상황(띄어쓰기가 없으면 구분이 안되는 상황)
+      태그 선택자들만 있는 상황
+      선택자1, 선택자2  선택자1 또는 선택자2
+
+      선택자 우선순위
+      - 하나의 요소에 여러 선택자가 겹쳐져 있는 상황이라면...
+      - 아이디선택자(1000) > 클래스선택자(100) > 태그선택자(10)
+      - 우선순위가 같은 경우 (클래스 선택자인 경우) 아래에 있는 것을 적용
+    -->
+</body>
+</html>

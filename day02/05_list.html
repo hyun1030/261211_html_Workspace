@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>list</title>
+</head>
+<body>
+    <!-- 
+    list를 나타내는 태그
+    1. 순서가 있는 리스트 : ol > li
+    2. 순서가 없는 리스트 : ul > li - 가장 많이 사용
+    3. 정의, 설명 리스트 : dl > dt / dd : 나중에 추가됨
+    
+    ol tag
+    - 순번 1,2,3,4 로마자 순번
+
+    ul tag
+    - 모양 ·
+
+    리스트의 기능으로 사용되기 보다는 상 / 하위 구조로 나뉠 수 있는 형태로 주로 사용
+    메뉴 바, 서브 메뉴 구성
+    -->
+    <ol>
+        <li>첫번째</li>
+        <li>두번째</li>
+        <li>세번째</li>
+        <li>네번째</li>
+        <li>다섯번째</li>
+    </ol>
+    <ul>
+        <li>첫번째</li>
+        <li>두번째</li>
+        <li>세번째</li>
+        <li>네번째</li>
+        <li>다섯번째</li>
+    </ul>
+
+    <!-- 리스트는 중첩이 가능함 -->
+    <ul>
+        <li>
+            <ol>
+                <li>111</li>
+                <li>222</li>
+                <li>333</li>
+            </ol>
+        </li>
+        <li>
+            <ol>
+                <li>444</li>
+                <li>555</li>
+                <li>666</li>
+            </ol>
+        </li>
+        <li>
+            <ol>
+                <li>777</li>
+                <li>888</li>
+                <li>999</li>
+            </ol>
+        </li>
+    </ul>
+    <dl>
+        <dt>정의1 - title</dt>
+        <dd>내용 설명 어쩌고 저쩌고...</dd>
+
+        <dt>정의2 - title</dt>
+        <dd>내용 설명 어쩌고 저쩌고...</dd>
+
+        <dt>정의3 - title</dt>
+        <dd>내용 설명 어쩌고 저쩌고...</dd>
+    </dl>
+
+    <ul>
+        <li>html</li>
+        <ol>
+            <li>HTML element</li>
+            <li>Attribute</li>
+            <li>a, img, list, table...</li>
+        </ol>
+
+        <li>css</li>
+        <ol>
+            <li>selectior</li>
+            <li>layout</li>
+            <li>font, color, border...</li>
+        </ol>
+        <li>javascript</li>
+        <dl>
+            <dt>java와 문법 구조가 비슷</dt>
+            <dd>java처럼 if, for, while 구문들을 이용하여 화면을 동적 제어</dd>
+        </dl>
+    </ul>
+
+</body>
+</html>

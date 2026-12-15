@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>text</title>
+    <style>
+        .line { text-indent: 15px; text-align: justify; width: 500px; 
+            text-overflow: ellipsis; /*... 말줄임표*/ overflow: hidden; /*white-space: nowrap;*/
+            text-wrap-mode: nowrap;}
+    </style>
+</head>
+<body>
+    <!-- 
+    text : 글자 상태
+    - text-align : 정렬상태(가로정렬)
+      left, right, center, justify(양쪽)
+    - text-decoration : 선긋기
+      none :  없음
+      underlind : 밑줄
+      overline : 밑줄
+      line-through : 가운데 줄(취소선)
+    
+    -->
+    <!-- 
+    text-overflow : 텍스트가 범위를 넘어가는 경우 (...) ellipsis
+    white-space : 글자가 넘어갔을 때 넘어간 글자를 어떻게 처리할 것인가...
+    - nowrap : 한 줄로 처리 
+    - wrap : 줄바꿈(기본)
+    - overflow : 요소가 넘어가면 어떻게 처리할 지 결정
+      hidden : 숨김
+      scroll : 스크롤바를 생성
+      auto : 자동 스크롤바 생성 (기본)
+    
+    -->
+      <p class="line">안녕하세요. 홍길동입니다. 안녕하세요. 홍길동입니다. 안녕하세요. 홍길동입니다. 
+        안녕하세요. 홍길동입니다. 안녕하세요. 홍길동입니다. 안녕하세요. 홍길동입니다. 
+        안녕하세요. 홍길동입니다. 안녕하세요. 홍길동입니다. 안녕하세요. 홍길동입니다.
+      </p>
+</body>
+</html>
