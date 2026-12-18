@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>배민</title>
+</head>
+<style>
+    * { box-sizing: border-box; line-height: 1.5;}
+    @font-face {
+        font-family: BMDOHYEON_ttf;
+        src: url(../font/BMDOHYEON_ttf.ttf);
+            
+    }
+
+    @keyframes rotate-vert-center {
+    0% {
+        -webkit-transform: rotateY(0);
+                transform: rotateY(0);
+    }
+    100% {
+        -webkit-transform: rotateY(360deg);
+                transform: rotateY(360deg);
+    }
+    }
+
+    body{ font-family: BMDOHYEON_ttf , sans-serif; background-color: rgb(12, 239, 211);}
+   
+   
+
+    .center { text-align: center;}
+    .title { padding: 50px 0;}
+    .title h1{ font-size: 35px; margin-top: 0;}
+    .title p{ font-size: 22px; margin-bottom: 0;}
+
+    .img-list{ width: 300px; display: flex; flex-direction: column; margin: 0 auto;}
+    .img-list .box{ width: 300px; border-radius: 10px; overflow: hidden; background-color: #fff; margin-bottom: 40px;} 
+    .img-list .box img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover;}
+
+    .img-list .info { padding: 30px;}
+    .img-list .info h4 { font-size: 20px; margin-top: 0;}
+    .img-list .info p{ font-size: 15px; word-break: keep-all;}
+    .img-list .info p del { color: #888;}
+    .img-list .info a { text-decoration: none;}
+    .img-list .info a:hover { text-decoration: underline;}
+
+    .logo-icon { position: fixed; bottom:0; right: 20px; animation: rotate-vert-center 2s linear infinite;}
+    .logo-icon img{ width: 100px; height: 100px; border-radius: 25px;}
+
+    .rotate-vert-center {
+	-webkit-animation: rotate-vert-center 0.5s cubic-bezier(0.455, 0.030, 0.515, 0.955) both;
+	        animation: rotate-vert-center 0.5s cubic-bezier(0.455, 0.030, 0.515, 0.955) both;}
+
+
+</style>
+<body>
+    <div class="container">
+        <div class="title center">
+            <h1>배달의 민족</h1>
+            <p>넌 배달할 때가 제일 멋있어</p>
+        </div>
+
+        <div class="img-list">
+            <div class="box">
+                <img src="../image/01_food.jpg" alt="food1">
+                <div class="info center">
+                    <h4>맛있는 초밥</h4>
+                    <p>주머니가 가벼운 당신의 마음까지 생각한 착한가격</p>
+                    <p><del>25,000원</del> 15,000원</p>
+                    <a href="#">바로결제</a>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="../image/02_food.jpg" alt="food2">
+                <div class="info center">
+                    <h4>맛있는 햄버거</h4>
+                    <p>주머니가 가벼운 당신의 마음까지 생각한 착한가격</p>
+                    <p><del>10,000원</del> 9,900원</p>
+                    <a href="#">바로결제</a>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="../image/03_food.jpg" alt="food3">
+                <div class="info center">
+                    <h4>맛있는 떡볶이</h4>
+                    <p>주머니가 가벼운 당신의 마음까지 생각한 착한가격</p>
+                    <p><del>15,000원</del> 13,000원</p>
+                    <a href="#">바로결제</a>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="../image/04_food.jpg" alt="food4">
+                <div class="info center">
+                    <h4>맛있는 김밥</h4>
+                    <p>주머니가 가벼운 당신의 마음까지 생각한 착한가격</p>
+                    <p><del>12,000원</del> 10,000원</p>
+                    <a href="#">바로결제</a>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="../image/05_food.jpg" alt="food5">
+                <div class="info center">
+                    <h4>맛있는 커피</h4>
+                    <p>주머니가 가벼운 당신의 마음까지 생각한 착한가격</p>
+                    <p><del>10,000원</del> 8,000원</p>
+                    <a href="#">바로결제</a>
+                </div>
+            </div>
+            
+        </div>
+
+    </div>
+
+    <div class="logo-icon">
+        <img src="../image/icon01.jpg" alt="logo">
+    </div>
+    
+    
+    
+</body>
+</html>

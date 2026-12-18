@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>display</title>
+    <style>
+        div{ width: 200px; height: 50px; background-color: #ffcc00; 
+            box-sizing: border-box; margin: 10px; padding: 10px;}
+        span, b { width: 200px; height: 50px; background-color: #ccff00; 
+            margin: 10px; padding: 10px; box-sizing: border-box; display: block;}
+        button { width: 200px; height: 50px; background-color: #00ccff; 
+            box-sizing: border-box; margin: 10px; padding: 10px;}
+    </style>
+</head>
+<body>
+    <!-- 
+    display 속성
+    - 태그가 가지고 있는 기본 속성을 변경하는 기술
+    - block / inline / lnlineblock
+    
+    - block
+    새 라인에서 시작 (한 컨텐츠가 한 라인을 차지하는 태그)
+    width, height 크기 조절이 가능
+    여백 조절이 가능(margin + padding)
+
+    - inline
+    현재 라인에서 이어서 시작 (자신의 컨텐츠 만큼만 자리를 차지하는 태그)
+    width, height 크기 조절이 불가능
+    margin(위, 아래)불가능, padding 가능
+
+    - inlineblock
+    현재 라인에서 이어서 시작 (자신의 컨텐츠 만큼만 자리를 차지하는 태그)
+    width, height 크기 조절 가능
+    여백 조절이 가능 (margin + padding)
+
+    -->
+    <div>block 속성</div>
+    <span>inline 속성</span>
+    <b>inline 속성</b>
+    <button>inlineblock 속성</button>
+</body>
+</html>

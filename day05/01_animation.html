@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>animation</title>
+    <!--  
+    animation : 규칙적인 움직임을 줄 때 사용
+    1. 애니메이션 등록(@keyframes)
+        - 시간배율 0% ~ 100% = from ~ to 대체 가능 
+        @keyframe 애니메이션이름{
+            시간배율{스타일;}
+            시간배율{스타일;}
+            시간배율{스타일;}
+        }
+    2. 애니메이션 적용
+        - 적용하려는 대상에게 애니메이션 등록
+        - animation-name : 동작 애니메이션 명
+        - animation-duration : 동작시간
+        - animation-iteration-count : 동작횟수 -> 숫자 or infinite(무한)
+
+    -->
+    <style>
+        @keyframes scaleFont {
+            from { font-size: 20px; }
+            50% { font-size: 50px; color: #c90000;}
+            to { font-size: 20px; color: #111;}
+        }
+
+        @keyframes move{
+            from{ margin-left: 10px;}
+            50% { margin-left: 300px; border-radius: 50%;}
+            to { margin-left: 10px;}
+        }
+
+        .ani{ font-size: 20px; animation-name: scaleFont; animation-duration: 3s; 
+            animation-duration: 3; height: 100px;}
+        
+        .box{ width: 100px; height: 100px; background-color: #ffcc00; margin-left: 10px;
+        animation: move 5s 3;}
+        
+    </style>
+</head>
+<body>
+    <div class="ani">animation</div>
+    <div class="box"></div>
+    
+    
+</body>
+</html>

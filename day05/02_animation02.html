@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @keyframes bounce {
+            from{ bottom: 0;}
+            25%{ bottom: 15px;}
+            50%{ bottom: 0;}
+            75%{ bottom: 30px;}
+            to{bottom:0}
+        }
+
+        .ani{
+            /* relation 없는 absolute는 body가 기준 */
+            position: absolute;
+            bottom: 0;
+            animation: bounce 1s infinite;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="ani">hihihi</div>
+</body>
+</html>

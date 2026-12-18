@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>float02</title>
+</head>
+<style>
+    .p-box{ width: 500px; height: 500px; background-color: #ccc; border: 1px solid #111;}
+    .p-box:after { content:""; display: block; clear: both; }
+    .box{ width: calc(100% / 3); height: 100%; float: right;}
+    .box1{ background-color: rgb(220, 254, 255);}
+    .box2{ background-color: #ffdede;}
+    .box3{ background-color: #d2d9ff;}
+</style>
+<body>
+    <!-- 
+    p-box : 500px * 500px
+    자식 box 3개를 3등분해서 넣기 
+    
+    -->
+    <div class="p-box">
+        <div class="box box1"></div>
+        <div class="box box2"></div>
+        <div class="box box3"></div>
+    </div>
+</body>
+</html>

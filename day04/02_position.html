@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>position</title>
+</head>
+<body>
+    <!-- 
+    position 속성 : 요소를 조금 더 유연하게 사용하기 위해 위치값을 부여하는 속성
+
+    - static : default, 별도로 지정하지 않은 경우
+    - fixed : 화면(screen)의 특정 위치에 고정
+    - sticky : 스크롤에 반응하여 특정 위치에 고정
+      부모 요소 조건이 있음
+      자기 자신의 부모에게만 반응함(적용)
+      부모 요소의 높이가 있어야하고 부모 높이만큼 sticky가 잡힘
+      부모 요소에 overflow: hidden, auto, scroll 속성이 들어가 있으면 적용 안됨
+    
+    - relative : absolute의 기준이 되는 값에 부여
+    - absolute : 절대 위치 지정
+      기준이 되는 요소의 절대 위치를 지정
+      기준이 되는 요소는 relative 속성을 가지고 있는 가장 가까운 조상
+      만약 내 조상 중 relative 속성이 없다면 body 기준이 됨
+    
+    -->
+      <style>
+        /* fixed */
+        .fixed { width: 50px; height: 50px; background-color: #111;  
+            text-align: center; align-content: center; border-radius: 50%;
+            position: fixed; bottom: 20px; right: 20px;}
+        .fixed a { color: #fff; text-decoration: none; font-weight: 700;}    
+
+        /* sticky */
+        nav{ position: sticky; top: 0; background-color: #ccc; margin: 20px; padding: 10px;}
+        nav a { text-decoration: none; font-size: 20px; margin: 20px; color: #111;}
+
+        /* absoulte, relative */
+        .outer{ position: relative; width: 500px; height: 300px; background-color: #ffcc00;}
+        .outer .inner{ position: absolute; right: 20px; bottom: 20px; width: 50px; height: 50px; background-color: #8646ff; }
+
+      </style>
+      <h1 id="top">position 속성</h1>
+      <nav>
+        <a href="">menu1</a>
+        <a href="">menu2</a>
+        <a href="">menu3</a>
+        <a href="">menu4</a>
+      </nav>
+
+      <div class="outer">
+        <div class="inner">inner box</div>
+      </div>
+      
+      <div class="fixed">
+        <a href="#top">TOP</a>
+      </div>
+
+      <ul>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        <li>dummy line</li>
+        
+        
+      </ul>
+</body>
+</html>
