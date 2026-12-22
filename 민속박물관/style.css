@@ -1,1 +1,713 @@
-.inner{}
+@import url(../day05/reset.css);
+body { font-size: 10px;}
+
+.wrap { min-width: 1400px;}
+
+/* .inner : 1360px */
+.inner{ width: 1360px; margin: auto; box-sizing: border-box;}
+
+/* con-box > padding: 120px 0 */
+.con-box { padding: 120px 0;}
+
+/* header */
+header { /* 메뉴 스티키 값 설정*/ position: sticky; top:0; background-color: #fff; z-index: 999;}
+
+header .top, .menu { border-bottom: 1px solid gray; padding: 10px 0;}
+header .top a, .menu a { font-weight: 500; color: gray; letter-spacing: -2px;}
+header .top a{ font-size: 0.8rem;}
+header .inner { display: flex; justify-content: space-between; text-align: center; align-items: center;}
+header .inner .top-left ul,
+header .inner .top-right ul{ display: flex;}
+
+header .inner .top-left ul li,
+header .inner .top-right ul li{ margin: 0 13px;}
+
+header .inner .top-right li {font-size: 13px; color: gray;} 
+header .inner .top-right svg { position: relative; width: 15px; top: -4px; left: -15px;}
+header .inner .top-right svg path { stroke : gray;}
+header .menu .menu-left{ display: flex; align-items: center;}
+header .menu .menu-left img { margin-right: 70px;}
+header .menu .menu-left ul { display: flex;}
+header .menu .menu-left ul li{ margin: 0 35px;}
+header .menu .menu-left ul li a{ color: #111; font-size: 17px;}
+
+header .menu .menu-right { width: 90px; height: 35px; border: 1px solid rgb(0, 74, 0); border-radius: 50px; align-content: center;}
+header .menu .menu-right a{ font-size: 13px; letter-spacing: -1px; color: rgb(0, 74, 0); font-weight: 600;}
+
+#g { color: rgb(0, 74, 0); font-weight: 600;}
+.after::after{ position: relative; content: ""; width: 1px; height: 13px; color: gray; display: inline-block; position: relative; top: 2px; left: 13px;}
+
+/* 메인 */
+main .slide{
+    width: 100%;
+    height: 677px;
+    background-image: url(../image/museum/main01.jpeg);
+    background-position: center;
+    background-size: cover;
+}
+main .slide .arrow-box{
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    position: relative;
+    top: 250px;
+}
+main .slide .arrow-box .arrow{
+    width: 68px;
+    height: 68px;
+    background-color: rgba(255, 255, 255, 0.309);
+    text-align: center;
+    align-content: center;
+}
+main .slide .arrow-box .arrow>svg>path{
+    /* 화살표 색 => 흰색 */
+    stroke: white;
+}
+main .slide .arrow-box .arrow1{
+    position: relative;
+    left: -150px;
+}
+main .slide .arrow-box .arrow2{
+    position: relative;
+    right: -150px;
+}
+main .slide .slide-main1{
+    color: white;
+    font-size: 50px;
+    text-align: left;
+    padding: 60px 0 0 0;
+}
+main .slide .slide-main1>h1{
+    margin: 15px 0;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+main .slide .slide-sub{
+    color: white;
+    font-weight: 700;
+    padding: 60px 0;
+    text-align: left;
+}
+main .slide .slide-sub>h3{
+    font-size: 30px;
+    margin-bottom: 15px;
+    letter-spacing: -1px;
+}
+
+/* left : 1060*80  right : 268*80 */
+main .slide-time{
+    display: flex;
+}
+main .time-left{
+    width: 1060px;
+    height: 80px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+main .time-left1{
+    display: flex;
+    margin-right: 30px;
+}
+main .time-left1>svg{
+    margin: 0 10px;
+}
+main .time-left1>div{
+    font-size: 1.2rem;
+    font-weight: 600;
+    padding-top: 10px;
+}
+main .time-left ul{
+    display: flex;
+    justify-content: center;
+}
+main .time-left ul>li{
+    margin: 0 30px;
+    font-size: 1.2rem;
+}
+main .time-left ul>li>span{
+    margin-right: 20px;
+}
+main .time-left ul>li>strong{
+    font-weight: 700;
+}
+
+main .time-right{
+    width: 268px;
+    height: 80px;
+    background-color: #00523c;
+    text-align: center;
+    align-content: center;
+}
+main .time-right svg{
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+}
+main .time-right svg>path{
+    stroke: white;
+}
+main .time-right span{
+    color: white;
+    font-size: 1.2rem;
+    font-weight: 600;
+    letter-spacing: -1px;
+    position: relative;
+    top: -6px;
+}
+
+/* 특별전시 & 상설전시*/
+.con1 .inner{
+    display: flex;
+    justify-content: space-between;
+}
+
+/* spcial 336*645 */
+.con1 .con1-left{
+    width: 336px;
+    margin-right: 50px;
+}
+.con1 .con1-right{
+    width: calc(100% - 386px);
+}
+.con1 .top{
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 2px solid black;
+    padding-bottom: 30px;
+    margin-bottom: 40px;
+}
+.con1 .top-left{
+    font-size: 35px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+.con1 .top-right img{
+    /* + */
+    width: 32px;
+    height: 32px;
+}
+.con1 .special-img img{
+    /* img size 336*476 */
+    width: 336px;
+    height: 476px;
+}
+/* general 320*200 */
+.con1 .general-img img{
+    width: 320px;
+    height: 200px;
+    margin-right: 30px;
+}
+.con1 .general-img .img{
+    display: flex;
+    align-items: center;
+    margin: 30px 0;
+    border-bottom: 2px solid gray;
+    padding-bottom: 30px;
+}
+
+/* discription */
+.con1 .discription strong{
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+.con1 .discription>p:nth-of-type(1){
+    font-size: 18px;
+    font-weight: 500;
+    margin: 15px 0 20px 0;
+    letter-spacing: -1px;
+}
+.con1 .discription>p:nth-of-type(2){
+    font-size: 17px;
+    color: gray;
+    margin: 15px 0 25px 0;
+    letter-spacing: -1px;
+    /* 한 줄의 높이 */
+    line-height: 1.5;
+}
+.con1 .discription>div{
+    letter-spacing: -1px;
+    font-size: 1rem;
+}
+.con1 .discription>div>svg{
+    position: relative;
+    left: 5px;
+    top: 3px;
+}
+
+/* 교육&체험 */
+.con2{
+    background-image: url(../image/museum/s2.jpg);
+    background-position: center;
+    background-size: cover;
+}
+.con2 .title{
+    font-size: 3rem;
+    font-weight: 700;
+    text-align: center;
+}
+.con2 .sub-title{
+    font-size: 1.3rem;
+    text-align: center;
+    margin: 50px 0 80px 0;
+    letter-spacing: -2px;
+}
+.con2 .sub-title>b{
+    font-weight: 600;
+}
+.con2 .sub-title>span:nth-of-type(1){
+    color: rgb(1, 169, 1);
+    padding: 0 5px;
+}
+.con2 .sub-title>span:nth-of-type(2){
+    color: rgb(100, 100, 100);
+}
+.con2 .story{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0 50px 0;
+}
+.con2 .story .story-img{
+    margin-bottom: 20px;
+}
+.con2 .story .story-img>img{
+    width: 320px;
+    height: 400px;
+}
+.con2 .story .story-box .story-age{
+    width: 50px;
+    height: 30px;
+    font-size: 14px;
+    font-weight: 700;
+    color: white;
+    text-align: center;
+    padding-top: 8px;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+}
+.con2 .story .story-box .u{
+    background-color: #1cb2a9;
+}
+.con2 .story .story-box .c{
+    background-color: #358cdc;
+}
+.con2 .story .story-box .story-title{
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -2px;
+    margin-bottom: 15px;
+}
+.con2 .story .story-box .story-days{
+    font-size: 18px;
+    letter-spacing: -2px;
+    color: gray;
+}
+.con2 .show{
+    width: 174px;
+    height: 48px;
+    border: 1px solid black;
+    text-align: center;
+    align-content: center;
+    margin: 100px auto 0;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+/* 방탈출 */
+.con3{
+    background-image: url(../image/museum/s3.jpg);
+    background-position: center;
+    background-size: cover;
+}
+.con3 .title{
+    font-size: 3rem;
+    font-weight: 700;
+    text-align: center;
+}
+.con3 .sub-title{
+    font-size: 1.3rem;
+    text-align: center;
+    margin: 50px 0 80px 0;
+    letter-spacing: -2px;
+    color: rgb(94, 94, 94);
+}
+.con3 .mid{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/* arrow 68*68 */
+.con3 .arrow{
+    width: 68px;
+    height: 68px;
+    background-color: gray;
+    background-position: center;
+    background-repeat: no-repeat;
+    /* svg -> bg-img */
+    filter: invert(100%);
+}
+.con3 .left-arrow{
+    background-image: url(
+        ../image/museum/imgi_31_default.svg
+    );
+}
+.con3 .right-arrow{
+    background-image: url(
+        ../image/museum/imgi_32_default.svg
+    );
+}
+.con3 .mid-main{
+    /* 1072*456 */
+    width: 1072px;
+    height: 456px;
+    box-shadow: 0px 0px 20px rgb(216, 216, 216);
+    display: flex;
+    justify-content: space-between;
+    box-sizing: border-box;
+}
+/* 파란-box 419*456  img 240*336 */
+.con3 .mid-main .left-box{
+    background-image: url(../image/museum/s3-01.jpg);
+    background-position: center;
+    background-size: cover;
+    width: 419px;
+    height: 456px;
+    position: relative;
+}
+.con3 .mid-main .left-box img{
+    width: 240px;
+    height: 336px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.con3 .mid-main .right-box{
+    width: calc(100% - 429px);
+    box-sizing: border-box;
+    padding: 60px 150px 0 80px;
+}
+.con3 .mid-main .right-box .right-title{
+    font-size: 35px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 30px;
+}
+.con3 .mid-main .right-box .right-discreption{
+    font-size: 1rem;
+    line-height: 1.2;
+    color: gray;
+    margin-bottom: 40px;
+}
+.con3 .mid-main .right-box .sub{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 40px;
+}
+.con3 .mid-main .right-box .box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.con3 .mid-main .right-box .star-box{
+    margin-right: 40px;
+}
+.con3 .mid-main .right-box .star-box>.star{
+    background-image: url(../image/museum/imgi_39_default.svg);
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 36px;
+    height: 36px;
+    background-color: rgb(230, 230, 230);
+    border-radius: 50%;
+}
+.con3 .mid-main .right-box .time-box>.time{
+    background-image: url(../image/museum/imgi_41_default.svg);
+    background-position: center;
+    background-size: 18px 18px;
+    background-repeat: no-repeat;
+    width: 36px;
+    height: 36px;
+    background-color: rgb(230, 230, 230);
+    border-radius: 50%;
+}
+.con3 .mid-main .right-box .box span{
+    font-size: 18px;
+    letter-spacing: -2px;
+    margin: 0 10px;
+}
+.con3 .mid-main .right-box .box .starts>.y{
+    /* 오렌지색 img -> 색변경 */
+    filter: brightness(0) saturate(100%) invert(64%) sepia(97%) saturate(1831%) hue-rotate(360deg) brightness(102%) contrast(106%);
+}
+.con3 .mid-main .right-box .time-box>span:nth-of-type(2){
+    color: gray;
+    font-size: 16px;
+}
+.con3 .mid-main .right-show{
+    width: 200px;
+    height: 60px;
+    background-image: url(../image/museum/s3-01.jpg);
+    text-align: center;
+    align-content: center;
+}
+.con3 .mid-main .right-show>a{
+    color: white;
+    font-size: 1rem;
+}
+
+.con3 .show {
+    width: 174px;
+    height: 48px;
+    border: 1px solid black;
+    text-align: center;
+    align-content: center;
+    margin: 100px auto 0;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+/* con4 */
+.con4 .inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.con4 .inner a{
+    color: white;
+}
+
+.con4 .box{
+    width: 656px;
+    height: 280px;
+    background-position: center;
+    background-size: cover;
+    padding: 0 20px;
+    box-sizing: border-box;
+    position: relative;
+    
+}
+
+.con4 .left-box {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.15)), url('../image/museum/s4-01.jpeg');
+}
+
+.con4 .right-box {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.15)), url('../image/museum/s4-02.jpeg');
+}
+
+.con4 .banner-box{
+    position: absolute;
+    left: 30px;
+    bottom: 30px;
+}
+
+.con4 .banner-box p:first-child{
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    letter-spacing: -2px;;
+}
+
+.con4 .banner-box p:last-child{
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: -1px;
+}
+
+.con5{
+    background: linear-gradient(90deg, #045a17 50%, #00470c 50%);
+    padding: 0;
+    box-sizing: border-box;
+}
+.con5 .inner{
+    display: flex;
+    justify-content: start;
+}
+.con5 .inner>a{
+    color: white;
+}
+.con5 .box{
+    display: flex;
+    align-items: center;
+    height: 100px;
+    width: 664px;
+    margin-right: 50px;
+}
+.con5 .box .icon{
+    width: 48px;
+    height: 48px;
+    align-content: center;
+    border-radius: 50%;
+    margin-right: 20px;
+    background-color: #003809;
+}
+.con5 .box .icon .icon-left{
+    width: 48px;
+    height: 48px;
+    background-image: url(../image/museum/imgi_42_default.svg);
+    filter: invert(100%);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 25px 25px;
+}
+.con5 .box .icon .icon-right{
+    width: 48px;
+    height: 48px;
+    background-image: url(../image/museum/imgi_44_default.svg);
+    filter: invert(100%);
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.con5 .box span{
+    font-size: 20px;
+    font-weight: 700;
+}
+.con5 .box img{
+    width: 36px;
+    height: 36px;
+    filter: invert(100%);
+    padding-left: 450px;
+}
+
+/* footer */
+#b{
+    color: #358cdc;
+}
+footer{
+    padding: 50px 0;
+}
+footer .top{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+footer .top .right-top>ul{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+footer .top .right-top>ul>li{
+    color: black;
+    font-size: 1rem;
+    font-weight: 500;
+    letter-spacing: -1px;
+    margin: 0 10px;
+}
+footer .top .right-bt{
+    display: flex;
+    justify-content: end;
+}
+footer .top .right-bt .family-site{
+    width: 168px;
+    height: 38px;
+    background-color: rgb(216, 216, 216);
+    border-radius: 50px;
+    padding: 10px 30px;
+    box-sizing: border-box;
+    margin-right: 30px;
+    font-size: 15px;
+    color: rgb(84, 84, 84);
+    position: relative;
+}
+footer .top .right-bt .family-site>img{
+    position: absolute;
+    width: 15px;
+    top: 12px;
+    right: 20px;
+}
+footer .top .right-bt .icon>img{
+    margin: 0 5px;
+}
+footer .bt{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+footer .bt .left-top{
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 30px;
+}
+footer .bt .left-top>img{
+    width: 15px;
+    padding-left: 10px;
+}
+footer .bt .left-mid{
+    font-size: 15px;
+    margin-bottom: 40px;
+}
+footer .bt .left-mid span{
+    font-size: 1rem;
+    letter-spacing: -1px;
+    margin: 0 10px;
+    color: rgb(88, 88, 88);
+}
+footer .bt .left-mid .mid2{
+    margin: 5px 0;
+}
+footer .bt .left-bt{
+    font-size: 14px;
+    letter-spacing: -1px;
+}
+footer .bt .bt-right{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+footer .bt .bt-right1{
+    margin-right: 30px;
+    display: flex;
+    align-items: center;
+}
+footer .bt .bt-right2{
+    display: flex;
+    align-items: center;
+}
+footer .bt .bt-right1 .img{
+    width: 40px;
+    height: 40px;
+    background-image: url(../image/museum/imgi_24_footer_mark_ismsp-gCa7SLmm.png);
+    background-position: center;
+    background-size: cover;
+    margin-right: 10px;
+}
+footer .bt .bt-right2 .img{
+    width: 44px;
+    height: 31px;
+    background-image: url(../image/museum/imgi_25_footer_mark_service-Bb-xvGQT.png);
+    background-position: center;
+    background-size: cover;
+    margin-right: 10px;
+}
+footer .bt .bt-right1 span{
+    font-size: 12px;
+    margin: 0 10px;
+    letter-spacing: -1px;
+    color: rgb(59, 59, 59);
+}
+footer .bt .bt-right2 div{
+    font-size: 12px;
+    letter-spacing: -1px;
+    color: rgb(59, 59, 59);
+}
+footer .fixed-top{
+    width: 40px;
+    height: 40px;
+    position: fixed;
+    bottom: 30px;
+    right: 50px;
+    background-color: white;
+    border-radius: 50%;
+    box-shadow: 0px 0px 10px rgb(149, 149, 149);
+    text-align: center;
+    align-content: center;
+}
+footer .fixed-top svg>path{
+    stroke: #003809;
+
+}

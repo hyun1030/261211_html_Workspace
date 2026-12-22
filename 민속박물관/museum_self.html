@@ -3,70 +3,607 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./style_self.css">
+    
     <title>museum_self</title>
     
 </head>
 <body>
-    <div class="wrap">
+    <div class="wrap" id="top">
         <header>
             <div class="top">
                 <div class="inner">
                     <div class="top-menu">
-                        <ul>
-                            <li><a>롯데월드 어드벤처</a></li>
-                            <li><a></a></li>
-                            <li><a></a></li>
-                            <li><a></a></li>
-                            <li><a></a></li>
-                            <li><a></a></li>
-                            <li><a></a></li>
-                            <li><a></a></li>
-                            <li><a></a></li>
-                            <li><a></a></li>
-                        </ul>
+                        <nav>
+                            <ul>
+                                <li><a href="#">롯데월드 어드벤처</a></li>
+                                <li><a href="#">롯데월드 어드벤처 부산</a></li>
+                                <li><a href="#">서울스카이</a></li>
+                                <li><a href="#">롯데월드 아쿠아리움</a></li>
+                                <li><a href="#">롯데워터파크</a></li>
+                                <li><a href="#">롯데월드 아쿠아리움 하노이</a></li>
+                                <li><a href="#" class="c1">민속박물관</a></li>
+                                <li><a href="#">아이스링크</a></li>
+                            </ul>
+                        </nav>
+                        <div class="user-page">
+                            <ul>
+                                <li><a href="#">로그인</a></li>
+                                <li class="lang-box">
+                                    <select class="lang-select">
+                                        <option value="ko" selected>KOR</option>
+                                        <option value="en">ENG</option>
+                                        <option value="jp">JPN</option>
+                                        <option value="cn">CHN</option>
+                                    </select>
+                                </li>
+                            </ul>
+                        </div>
                     </div>
                 </div>
             </div>
+            
             <div class="menu">
-                <div class="inner"></div>
+                <div class="inner">
+                    
+                    <a href="/">
+                        <img src="../image/museum/logo.svg">
+                    </a>
+            
+                    <nav class="gnb">
+                        <ul class="menu-list">
+                            <li>
+                                <a href="#">민속박물관</a>
+                            </li>
+                            <li>
+                                <a href="#">부대시설</a>
+                            </li>
+                            <li>
+                                <a href="#">전시정보</a>
+                            </li>
+                            <li>
+                                <a href="#">프로그램</a>
+                            </li>
+                            <li>
+                                <a href="#">소통서비스</a>
+                            </li>
+                        </ul>
+                    </nav>
+
+                    <div class="btn">
+                        <a href="#">예매하기</a>
+                    </div>
+                    
+                </div>
             </div>
         </header>
 
         <main>
-            <!-- 메인 슬라이드 이미지 -->
-            <div class="slider">
-                <div class="inner"></div>
+        <!-- 메인 슬라이드 이미지 -->
+        <div class="slider">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <img src="../image/museum/main01.jpeg" alt="메인이미지1">
+
+                   <button type="button" class="icon prev" aria-label="이전">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M27 6L13 20" stroke="var(--iconColor, #fff)" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="round"></path>
+                            <path d="M13 20L27 34" stroke="var(--iconColor, #fff)" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    
+                    <div class="slide-content">
+                        <div class="inner">
+                            <h1 class="slide-title">롯데월드<br>민속박물관</h1>
+                            <p class="slide-desc">롯데월드 민속박물관은 우리민족의 역사와<br>전통문화가 살아 숨쉬는 공간입니다.</p>
+                        </div>
+                    </div>
+
+                    <button type="button" class="icon next" aria-label="다음">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M13 6L27 20" stroke="var(--iconColor, #fff)" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="round"></path>
+                            <path d="M27 20L13 34" stroke="var(--iconColor, #fff)" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+
+                </div>
             </div>
+        </div>
+
+        <div class="time-bar">
+            <div class="inner">
+                <div class="info">
+                    <div class="title">
+                        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M5.57227 5.14062V11.5692H12.0008" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                            <path d="M6.42871 11.5541L8.89815 9.08663C10.9695 7.01876 13.6568 5.68009 16.5552 5.27231C19.4535 4.86453 22.4059 5.40973 24.9674 6.82578C27.5289 8.24182 29.5609 10.452 30.7571 13.1233C31.9533 15.7946 32.2489 18.7823 31.5995 21.6362C30.95 24.4901 29.3907 27.0556 27.1563 28.9463C24.922 30.8369 22.1338 31.9502 19.2117 32.1183C17.7883 32.2003 16.3707 32.0558 15.0093 31.6985" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                            <circle cx="8.99958" cy="29.5748" r="1.28571" fill="#111111"></circle>
+                            <circle cx="5.57185" cy="25.7154" r="1.28571" fill="#111111"></circle>
+                            <circle cx="3.857" cy="21.2154" r="1.28571" fill="#111111"></circle>
+                            <circle cx="4.28669" cy="16.7154" r="1.28571" fill="#111111"></circle>
+                            <path d="M18 11.5703V18.8618H25.0714" stroke="var(--iconColor, #005e3c)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                        <span>민속박물관 운영시간</span>
+                    </div>
+
+                    <dl class="time-box">
+                        <div class="item">
+                        <dt class="time-week">평일</dt>
+                        <dd class="time-hour">11:00 ~ 19:00</dd>
+                        </div>
+                        <div class="item">
+                        <dt class="time-week">주말/공휴일</dt>
+                        <dd class="time-hour">11:00 ~ 19:00</dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <a href="" class="time-detail">
+                    <svg width="28" height="28" viewBox="0 0 21 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M16.0725 2.85938H4.92969C3.27283 2.85938 1.92969 4.20252 1.92969 5.85937V15.5737C1.92969 17.2305 3.27283 18.5737 4.92969 18.5737H16.0725C17.7294 18.5737 19.0725 17.2305 19.0725 15.5737V5.85938C19.0725 4.20252 17.7294 2.85938 16.0725 2.85938Z" stroke="var(--iconColor, #111)" stroke-width="1.5" stroke-linejoin="round"></path>
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M11.5703 8.57031V14.2846H15.1417V8.57031H11.5703Z" stroke="var(--iconColor, #111)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M7.64453 1.42969V5.00112" stroke="var(--iconColor, #111)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M13.3555 1.42969V5.00112" stroke="var(--iconColor, #111)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M5.85547 8.57031H9.4269V14.2846H5.85547" stroke="var(--iconColor, #111)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M9.42969 11.4297H6.92969" stroke="var(--iconColor, #111)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                    <span>일별 상세 일정 보기</span>
+                </a>
+            </div>
+        </div>
+        
 
             <!-- 특별전시 상설전시 -->
             <div class="con-box con1">
-                 <div class="inner"></div>
+                 <div class="inner">
+                    <div class="exhibition-box">
+                        <div class="exhibition-left">
+                            <div class="title">
+                                <span>특별전시</span>
+                                <a href="">
+                                    <svg width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M12 5.5V18.5" stroke="var(--iconColor, #111111)" stroke-width="1.8" stroke-linecap="round"></path>
+                                        <path d="M18.5 12L5.5 12" stroke="var(--iconColor, #111111)" stroke-width="1.8" stroke-linecap="round"></path>
+                                    </svg>
+                                </a>
+                            </div>
+
+                            <div class="list">
+                                <a href="">
+                                    <img src="../image/museum/s1-01.jpeg">
+                                </a>
+                            </div>
+                        </div>
+                       
+                        <div class="exhibition-right">
+                            <div class="title">
+                                <span>상설전시</span>
+                                <a href="">
+                                    <svg width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M12 5.5V18.5" stroke="var(--iconColor, #111111)" stroke-width="1.8" stroke-linecap="round"></path>
+                                        <path d="M18.5 12L5.5 12" stroke="var(--iconColor, #111111)" stroke-width="1.8" stroke-linecap="round"></path>
+                                    </svg>
+                                </a>
+                            </div>
+
+                            <div class="card">
+                                <div class="list">
+                                    <img src="../image/museum/s1-02.jpg">
+
+                                    <div class="info">
+                                        <h4>선사시대</h4>
+                                        <p>선사시대 사람들의 일상생활 모습을 모형으로 재현</p>
+                                        <p class="c2">선사시대에서는 구석기, 신석기, 청동기 시대의 유물이 전시되고 있으며, 각 시대별 사람들의 일상생활 모습을 모형으로 재현하여 생생하게 감상할 수 있습니다. </p>
+                                        <a href="">바로가기
+                                            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <rect width="18" height="18" rx="9" fill="#337E63"></rect>
+                                                <path d="M9 5V12.9969" stroke="white" stroke-width="1.5" stroke-linecap="round"></path>
+                                                <path d="M12.9961 9L4.99922 9" stroke="white" stroke-width="1.5" stroke-linecap="round"></path>
+                                            </svg>
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <div class="list">
+                                    <img src="../image/museum/s1-03.jpg">
+
+                                    <div class="info">
+                                        <h4>삼국시대</h4>
+                                        <p>고구려부터 가야까지의 문화를 모형으로 재현</p>
+                                        <p class="c2">삼국시대실에서는 고대 삼국(고구려, 백제, 신라)과 가야의 찬란한 문화를 다양한 유물과 모형을 통해 감상하실 수 있습니다.</p>
+                                        <a href="">바로가기
+                                            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <rect width="18" height="18" rx="9" fill="#337E63"></rect>
+                                                <path d="M9 5V12.9969" stroke="white" stroke-width="1.5" stroke-linecap="round"></path>
+                                                <path d="M12.9961 9L4.99922 9" stroke="white" stroke-width="1.5" stroke-linecap="round"></path>
+                                            </svg>
+                                        </a>
+                                    </div>
+                                </div>
+
+                            </div>
+                            
+
+                        </div>
+                    </div> 
+                 </div>
             </div>
 
             <!-- 교육&체험 -->
             <div class="con-box con2">
-                <div class="inner"></div>
+                <div class="inner">
+                    <div class="mb-80">
+                        <div class="title">
+                            <h2>교육 & 체험</h2>
+                        </div>
+                        <div class="tab-head">
+                            <div class="tab-menu">
+                                <ul>
+                                    <li class="c1"><span>역사교육</span></li>
+                                    <li class="circle"><span>전통공예체험</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="tab-entire">
+                            <div class="tab-list">
+                                <div class="poster">
+                                    <a class="poster-link" href="">
+                                        <div class="poster-box">
+                                            <div class="poster-img">
+                                                <img src="../image/museum/s2-01.jpeg" alt="">
+                                            </div>
+                                            <div class="poster-cont">
+                                                <div class="poster-badge sky">
+                                                    <span>유아</span>
+                                                </div>
+                                                <strong class="poster-title">구석기인의 하루</strong>
+                                                <span class="poster-date">2025.03.05 ~ 2035.12.31</span>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="poster">
+                                    <a class="poster-link" href="">
+                                        <div class="poster-box">
+                                            <div class="poster-img">
+                                                <img src="../image/museum/s2-02.jpeg" alt="">
+                                            </div>
+                                            <div class="poster-cont">
+                                                <div class="poster-badge sky">
+                                                    <span>유아</span>
+                                                </div>
+                                                <strong class="poster-title">열두 동물의 신나는 달리기</strong>
+                                                <span class="poster-date">2025.03.05 ~ 2035.12.31</span>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="poster">
+                                    <a class="poster-link" href="">
+                                        <div class="poster-box">
+                                            <div class="poster-img">
+                                                <img src="../image/museum/s2-03.jpeg" alt="">
+                                            </div>
+                                            <div class="poster-cont">
+                                                <div class="poster-badge blue">
+                                                    <span>초등</span>
+                                                </div>
+                                                <strong class="poster-title">[선사~조선]왁자지껄! 살아있는 박물관</strong>
+                                                <span class="poster-date">2025.03.05 ~ 2035.12.31</span>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="poster">
+                                    <a class="poster-link" href="">
+                                        <div class="poster-box">
+                                            <div class="poster-img">
+                                                <img src="../image/museum/s2-04.jpeg" alt="">
+                                            </div>
+                                            <div class="poster-cont">
+                                                <div class="poster-badge blue">
+                                                    <span>초등</span>
+                                                </div>
+                                                <strong class="poster-title">[테마]유물 속 십이지신 이야기</strong>
+                                                <span class="poster-date">2025.03.05 ~ 2035.12.31</span>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                   
+                    <div id="btn">
+                        <a href="">
+                            전체보기
+                        </a>
+                    </div>
+
+                </div>
             </div>
 
             <!-- 방탈출 -->
             <div class="con-box con3">
-                <div class="inner"></div>
+                <div class="inner">
+                    <div class="title">
+                        <h2>“롯데월드 X 제로월드” 방탈출</h2>
+                        <p>경험해보고 싶었던 “새로운 세상” 만나보세요</p>
+                    </div>
+
+                    <div class="slide-wrap">
+
+                        <button type="button" class="icon prev" aria-label="이전">
+                            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M27 6L13 20" stroke="var(--iconColor, #fff)" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="round"></path>
+                                <path d="M13 20L27 34" stroke="var(--iconColor, #fff)" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="round"></path>
+                            </svg>
+                        </button>
+
+                        <div class="slide-image">
+                            <img src="../image/museum/s3-02.jpeg">
+                        </div>
+
+                        <div class="content">
+                            <h2>파란 波瀾 [롯데월드 X 파노라마]</h2>
+                            <p class="description"> 파란波瀾 [명사] 1. ........................ 2. 순탄하지 아니하고 어수선하게 계속되는 여러 가지 시련</p>
+                            <div class="info-area">
+
+                                <div class="info-item">
+                                    <div class="info-icon">
+                                        <img src="../image/museum/imgi_39_default.svg">
+                                    </div>
+                                    <strong>난이도</strong>
+                                    <div class="star">
+                                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" style="--iconColor: #FFB52C;">
+                                            <path d="M8.62118 0.402738L10.5827 4.53221C10.6273 4.63703 10.6975 4.72781 10.7863 4.79553C10.875 4.86325 10.9792 4.90552 11.0885 4.91815L15.4187 5.5871C15.5441 5.6039 15.6623 5.65756 15.7596 5.7418C15.8568 5.82604 15.929 5.93739 15.9678 6.06284C16.0066 6.18829 16.0104 6.32267 15.9787 6.45027C15.947 6.57788 15.8812 6.69345 15.7888 6.78349L12.6676 10.0125C12.588 10.0901 12.5282 10.1872 12.4937 10.2951C12.4592 10.4029 12.4512 10.518 12.4703 10.6299L13.2228 15.1711C13.2446 15.3016 13.2308 15.4358 13.183 15.5585C13.1353 15.6813 13.0554 15.7875 12.9526 15.8653C12.8498 15.943 12.7281 15.9891 12.6014 15.9983C12.4747 16.0075 12.348 15.9794 12.2359 15.9172L8.33744 13.7689C8.23761 13.7178 8.12789 13.6912 8.01668 13.6912C7.90548 13.6912 7.79575 13.7178 7.69593 13.7689L3.79751 15.9172C3.68535 15.9794 3.55871 16.0075 3.432 15.9983C3.30529 15.9891 3.18359 15.943 3.08076 15.8653C2.97792 15.7875 2.89808 15.6813 2.85032 15.5585C2.80255 15.4358 2.78878 15.3016 2.81056 15.1711L3.56311 10.5785C3.58218 10.4666 3.57411 10.3514 3.53964 10.2436C3.50516 10.1357 3.44538 10.0386 3.36572 9.961L0.207507 6.78349C0.114071 6.69099 0.0483625 6.57222 0.01834 6.44157C-0.0116826 6.31092 -0.0047305 6.174 0.0383539 6.04738C0.0814384 5.92077 0.158807 5.8099 0.261087 5.72821C0.363367 5.64651 0.48617 5.59749 0.61462 5.5871L4.94483 4.91815C5.05413 4.90552 5.15835 4.86325 5.24709 4.79553C5.33584 4.72781 5.40602 4.63703 5.45063 4.53221L7.41218 0.402738C7.4656 0.282467 7.5509 0.180641 7.65801 0.10928C7.76512 0.0379185 7.88957 0 8.01668 0C8.14379 0 8.26824 0.0379185 8.37536 0.10928C8.48247 0.180641 8.56777 0.282467 8.62118 0.402738Z" fill="var(--iconColor, #ddd)"></path>
+                                        </svg>
+                                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" style="--iconColor: #FFB52C;">
+                                            <path d="M8.62118 0.402738L10.5827 4.53221C10.6273 4.63703 10.6975 4.72781 10.7863 4.79553C10.875 4.86325 10.9792 4.90552 11.0885 4.91815L15.4187 5.5871C15.5441 5.6039 15.6623 5.65756 15.7596 5.7418C15.8568 5.82604 15.929 5.93739 15.9678 6.06284C16.0066 6.18829 16.0104 6.32267 15.9787 6.45027C15.947 6.57788 15.8812 6.69345 15.7888 6.78349L12.6676 10.0125C12.588 10.0901 12.5282 10.1872 12.4937 10.2951C12.4592 10.4029 12.4512 10.518 12.4703 10.6299L13.2228 15.1711C13.2446 15.3016 13.2308 15.4358 13.183 15.5585C13.1353 15.6813 13.0554 15.7875 12.9526 15.8653C12.8498 15.943 12.7281 15.9891 12.6014 15.9983C12.4747 16.0075 12.348 15.9794 12.2359 15.9172L8.33744 13.7689C8.23761 13.7178 8.12789 13.6912 8.01668 13.6912C7.90548 13.6912 7.79575 13.7178 7.69593 13.7689L3.79751 15.9172C3.68535 15.9794 3.55871 16.0075 3.432 15.9983C3.30529 15.9891 3.18359 15.943 3.08076 15.8653C2.97792 15.7875 2.89808 15.6813 2.85032 15.5585C2.80255 15.4358 2.78878 15.3016 2.81056 15.1711L3.56311 10.5785C3.58218 10.4666 3.57411 10.3514 3.53964 10.2436C3.50516 10.1357 3.44538 10.0386 3.36572 9.961L0.207507 6.78349C0.114071 6.69099 0.0483625 6.57222 0.01834 6.44157C-0.0116826 6.31092 -0.0047305 6.174 0.0383539 6.04738C0.0814384 5.92077 0.158807 5.8099 0.261087 5.72821C0.363367 5.64651 0.48617 5.59749 0.61462 5.5871L4.94483 4.91815C5.05413 4.90552 5.15835 4.86325 5.24709 4.79553C5.33584 4.72781 5.40602 4.63703 5.45063 4.53221L7.41218 0.402738C7.4656 0.282467 7.5509 0.180641 7.65801 0.10928C7.76512 0.0379185 7.88957 0 8.01668 0C8.14379 0 8.26824 0.0379185 8.37536 0.10928C8.48247 0.180641 8.56777 0.282467 8.62118 0.402738Z" fill="var(--iconColor, #ddd)"></path>
+                                        </svg>
+                                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M8.62118 0.402738L10.5827 4.53221C10.6273 4.63703 10.6975 4.72781 10.7863 4.79553C10.875 4.86325 10.9792 4.90552 11.0885 4.91815L15.4187 5.5871C15.5441 5.6039 15.6623 5.65756 15.7596 5.7418C15.8568 5.82604 15.929 5.93739 15.9678 6.06284C16.0066 6.18829 16.0104 6.32267 15.9787 6.45027C15.947 6.57788 15.8812 6.69345 15.7888 6.78349L12.6676 10.0125C12.588 10.0901 12.5282 10.1872 12.4937 10.2951C12.4592 10.4029 12.4512 10.518 12.4703 10.6299L13.2228 15.1711C13.2446 15.3016 13.2308 15.4358 13.183 15.5585C13.1353 15.6813 13.0554 15.7875 12.9526 15.8653C12.8498 15.943 12.7281 15.9891 12.6014 15.9983C12.4747 16.0075 12.348 15.9794 12.2359 15.9172L8.33744 13.7689C8.23761 13.7178 8.12789 13.6912 8.01668 13.6912C7.90548 13.6912 7.79575 13.7178 7.69593 13.7689L3.79751 15.9172C3.68535 15.9794 3.55871 16.0075 3.432 15.9983C3.30529 15.9891 3.18359 15.943 3.08076 15.8653C2.97792 15.7875 2.89808 15.6813 2.85032 15.5585C2.80255 15.4358 2.78878 15.3016 2.81056 15.1711L3.56311 10.5785C3.58218 10.4666 3.57411 10.3514 3.53964 10.2436C3.50516 10.1357 3.44538 10.0386 3.36572 9.961L0.207507 6.78349C0.114071 6.69099 0.0483625 6.57222 0.01834 6.44157C-0.0116826 6.31092 -0.0047305 6.174 0.0383539 6.04738C0.0814384 5.92077 0.158807 5.8099 0.261087 5.72821C0.363367 5.64651 0.48617 5.59749 0.61462 5.5871L4.94483 4.91815C5.05413 4.90552 5.15835 4.86325 5.24709 4.79553C5.33584 4.72781 5.40602 4.63703 5.45063 4.53221L7.41218 0.402738C7.4656 0.282467 7.5509 0.180641 7.65801 0.10928C7.76512 0.0379185 7.88957 0 8.01668 0C8.14379 0 8.26824 0.0379185 8.37536 0.10928C8.48247 0.180641 8.56777 0.282467 8.62118 0.402738Z" fill="var(--iconColor, #ddd)"></path>
+                                        </svg>
+                                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M8.62118 0.402738L10.5827 4.53221C10.6273 4.63703 10.6975 4.72781 10.7863 4.79553C10.875 4.86325 10.9792 4.90552 11.0885 4.91815L15.4187 5.5871C15.5441 5.6039 15.6623 5.65756 15.7596 5.7418C15.8568 5.82604 15.929 5.93739 15.9678 6.06284C16.0066 6.18829 16.0104 6.32267 15.9787 6.45027C15.947 6.57788 15.8812 6.69345 15.7888 6.78349L12.6676 10.0125C12.588 10.0901 12.5282 10.1872 12.4937 10.2951C12.4592 10.4029 12.4512 10.518 12.4703 10.6299L13.2228 15.1711C13.2446 15.3016 13.2308 15.4358 13.183 15.5585C13.1353 15.6813 13.0554 15.7875 12.9526 15.8653C12.8498 15.943 12.7281 15.9891 12.6014 15.9983C12.4747 16.0075 12.348 15.9794 12.2359 15.9172L8.33744 13.7689C8.23761 13.7178 8.12789 13.6912 8.01668 13.6912C7.90548 13.6912 7.79575 13.7178 7.69593 13.7689L3.79751 15.9172C3.68535 15.9794 3.55871 16.0075 3.432 15.9983C3.30529 15.9891 3.18359 15.943 3.08076 15.8653C2.97792 15.7875 2.89808 15.6813 2.85032 15.5585C2.80255 15.4358 2.78878 15.3016 2.81056 15.1711L3.56311 10.5785C3.58218 10.4666 3.57411 10.3514 3.53964 10.2436C3.50516 10.1357 3.44538 10.0386 3.36572 9.961L0.207507 6.78349C0.114071 6.69099 0.0483625 6.57222 0.01834 6.44157C-0.0116826 6.31092 -0.0047305 6.174 0.0383539 6.04738C0.0814384 5.92077 0.158807 5.8099 0.261087 5.72821C0.363367 5.64651 0.48617 5.59749 0.61462 5.5871L4.94483 4.91815C5.05413 4.90552 5.15835 4.86325 5.24709 4.79553C5.33584 4.72781 5.40602 4.63703 5.45063 4.53221L7.41218 0.402738C7.4656 0.282467 7.5509 0.180641 7.65801 0.10928C7.76512 0.0379185 7.88957 0 8.01668 0C8.14379 0 8.26824 0.0379185 8.37536 0.10928C8.48247 0.180641 8.56777 0.282467 8.62118 0.402738Z" fill="var(--iconColor, #ddd)"></path>
+                                        </svg>
+                                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M8.62118 0.402738L10.5827 4.53221C10.6273 4.63703 10.6975 4.72781 10.7863 4.79553C10.875 4.86325 10.9792 4.90552 11.0885 4.91815L15.4187 5.5871C15.5441 5.6039 15.6623 5.65756 15.7596 5.7418C15.8568 5.82604 15.929 5.93739 15.9678 6.06284C16.0066 6.18829 16.0104 6.32267 15.9787 6.45027C15.947 6.57788 15.8812 6.69345 15.7888 6.78349L12.6676 10.0125C12.588 10.0901 12.5282 10.1872 12.4937 10.2951C12.4592 10.4029 12.4512 10.518 12.4703 10.6299L13.2228 15.1711C13.2446 15.3016 13.2308 15.4358 13.183 15.5585C13.1353 15.6813 13.0554 15.7875 12.9526 15.8653C12.8498 15.943 12.7281 15.9891 12.6014 15.9983C12.4747 16.0075 12.348 15.9794 12.2359 15.9172L8.33744 13.7689C8.23761 13.7178 8.12789 13.6912 8.01668 13.6912C7.90548 13.6912 7.79575 13.7178 7.69593 13.7689L3.79751 15.9172C3.68535 15.9794 3.55871 16.0075 3.432 15.9983C3.30529 15.9891 3.18359 15.943 3.08076 15.8653C2.97792 15.7875 2.89808 15.6813 2.85032 15.5585C2.80255 15.4358 2.78878 15.3016 2.81056 15.1711L3.56311 10.5785C3.58218 10.4666 3.57411 10.3514 3.53964 10.2436C3.50516 10.1357 3.44538 10.0386 3.36572 9.961L0.207507 6.78349C0.114071 6.69099 0.0483625 6.57222 0.01834 6.44157C-0.0116826 6.31092 -0.0047305 6.174 0.0383539 6.04738C0.0814384 5.92077 0.158807 5.8099 0.261087 5.72821C0.363367 5.64651 0.48617 5.59749 0.61462 5.5871L4.94483 4.91815C5.05413 4.90552 5.15835 4.86325 5.24709 4.79553C5.33584 4.72781 5.40602 4.63703 5.45063 4.53221L7.41218 0.402738C7.4656 0.282467 7.5509 0.180641 7.65801 0.10928C7.76512 0.0379185 7.88957 0 8.01668 0C8.14379 0 8.26824 0.0379185 8.37536 0.10928C8.48247 0.180641 8.56777 0.282467 8.62118 0.402738Z" fill="var(--iconColor, #ddd)"></path>
+                                        </svg>
+                                    </div>
+                                    
+                                </div>
+
+                                <div class="info-item">
+                                    <div class="info-icon">
+                                        <img src="../image/museum/imgi_41_default.svg">
+                                    </div>
+                                    <strong>테마시간</strong>
+                                    <span>65분</span>
+                                </div>
+
+                            </div>
+
+                             <a href="#" class="detail-btn">자세히 보기</a>
+
+                        </div>
+
+                        <button type="button" class="icon next" aria-label="다음">
+                            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M13 6L27 20" stroke="var(--iconColor, #fff)" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="round"></path>
+                                <path d="M27 20L13 34" stroke="var(--iconColor, #fff)" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="round"></path>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div class="slide-dots">
+                        <span class="active"></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <div id="btn">
+                        <a href="#">전체보기</a>
+                    </div>
+
+                </div>
             </div>
 
             <!-- 전통혼례장 바로가기 -->
             <div class="con-box con4">
-                <div class="inner"></div>
+                 <div class="inner">
+                    <div class="top">
+                        <a href="#" class="card">
+                            <div class="text-box">
+                                <h3>전통혼례장 바로가기</h3>
+                                <p>우리 고유의 옛말과 품격을 선도하는 전통혼례장을 경험해보세요!</p>
+                            </div>
+                        </a>
+
+                        <a href="#" class="card">
+                            <div class="text-box">
+                                <h3>민속기념품점 바로가기</h3>
+                                <p>우리 고유의 옛말과 품격을 선도하는 민속기념품점입니다. </p>
+                            </div>
+                        </a>
+
+                    </div>
+                 </div>
             </div>
 
             <!-- 이용문의 & 오시는길 -->
-            <div class="con-box con5">
-                <div class="inner"></div>
+            <div class="con5" id="quick">
+                
+                <div class="quick-menu">
+                    
+                        <div class="quick-item">
+                            <div class="entire first">
+                                <div class="quick-left">
+                                    <div class="quick-icon">
+                                        <!-- 정보 아이콘 -->
+                                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" style="--iconColor: #fff;">
+                                            <circle cx="10" cy="10" r="8" stroke="var(--iconColor,#111111)" stroke-width="1.8"></circle>
+                                            <rect width="1.9" height="1.9" rx="0.95" transform="matrix(-1 8.74228e-08 8.74228e-08 1 10.9502 5.80005)" fill="var(--iconColor, #111111)"></rect>
+                                            <rect width="1.9" height="5.5" rx="0.95" transform="matrix(-1 8.74228e-08 8.74228e-08 1 10.9502 8.69995)" fill="var(--iconColor, #111111)"></rect>
+                                        </svg>
+                                    </div>
+                                    <strong>이용문의</strong>
+                                </div>
+                                <div class="quick-arrow">
+                                    <svg width="35" height="35" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" style="--iconColor: #fff;">
+                                        <path d="M2.92969 10L16.3644 10" stroke="var(--iconColor, #111111)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        <path d="M11.7695 4.69535L17.0731 9.99887L12.1235 14.9485" stroke="var(--iconColor, #111111)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                    </svg>
+                                </div> 
+                            </div>
+                        </div>
+                    
+
+                
+                        <div class="quick-item">
+                            <div class="entire two">
+                                <div class="quick-left last">
+                                    <div class="quick-icon">
+                                        <!-- 지도 아이콘 -->
+                                        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" style="--iconColor: #fff;">
+                                            <path d="M9.80078 4.20312V19.6031" stroke="var(--iconColor, #111111)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+                                            <path d="M18.1992 8.39844V23.7984" stroke="var(--iconColor, #111111)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+                                            <path d="M2.80078 8.12312V23.8031L9.92805 19.8831L18.0735 23.8031L25.2008 19.8831V4.20312L18.0735 8.12312L9.92805 4.20312L2.80078 8.12312Z" stroke="var(--iconColor, #111111)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        </svg>
+                                    </div>
+                                    <strong>오시는 길</strong>
+                                </div>
+                                <div class="quick-arrow last">
+                                    <svg width="35" height="35" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" style="--iconColor: #fff;">
+                                        <path d="M2.92969 10L16.3644 10" stroke="var(--iconColor, #111111)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        <path d="M11.7695 4.69535L17.0731 9.99887L12.1235 14.9485" stroke="var(--iconColor, #111111)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                    
+                </div>
+                
             </div>
         </main>
 
         <footer>
-            <div class="inner"></div>
+            <div class="inner">
+                <div class="footer-top">
+
+                        <div class="footer-logo">
+                            <a href="#">
+                                <img src="../image/museum/footer-logo.svg" alt="LOTTE WORLD">
+                            </a>
+                        </div>
+
+                        <nav class="footer-nav">
+                            <a href="#">롯데월드 어드벤처 소개</a>
+                            <a href="#">롯데월드 소개</a>
+                            <a href="#">이용약관</a>
+                            <a href="#" class="privacy">개인정보처리방침</a>
+                            <a href="#">사이트맵</a>
+                        </nav>
+
+                    </div>
+
+                    <!-- 패밀리사이트 및 SNS -->
+                    <div class="footer-middle">
+
+                        <!--<select class="family-site">
+                            <option>Family Site</option>
+                            <option>롯데칠성음료</option>
+                            <option>롯데백화점</option>
+                        </select>-->
+                        <div class="family-site">
+                            Family-site
+                            <div class="icon">
+                                <img src="../image/museum/imgi_26_default.svg">
+                            </div>
+                        </div>
+
+                        <div class="footer-sns">
+
+                            <a href="#" aria-label="Instagram">
+                                <img src="../image/museum/imgi_45_default.svg">
+                            </a>
+                            <a href="#" aria-label="YouTube">
+                                <img src="../image/museum/imgi_46_default.svg">
+                            </a>
+                            <a href="#" aria-label="Facebook">
+                                <img src="../image/museum/imgi_47_default.svg">
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <!-- 하단 회사정보 및 인증마크 -->
+                    <div class="footer-bottom">
+
+                        <div class="footer-info">
+
+                            <strong>롯데월드 어드벤처 
+                                <img src="../image/museum/imgi_26_default.svg">
+                            </strong>
+
+                            <p>
+                                서울특별시 송파구 올림픽로 240 호텔롯데 롯데월드
+                                &nbsp; | &nbsp; 대표자 : 권오상
+                            </p>
+
+                            <p>
+                                사업자등록번호 : 219-85-00014
+                                &nbsp; | &nbsp;
+                                통신판매업신고번호 : 송파 제5513호
+                                &nbsp; | &nbsp;
+                                전화 : 1661-2000
+                            </p>
+
+                            <p class="copyright">
+                                COPYRIGHT 2025 LOTTEWORLD. ALL RIGHTS RESERVED.
+                            </p>
+
+                        </div>
+
+                        <!-- 인증마크 -->
+                        <div class="footer-cert">
+
+                            <div class="cert-item">
+                                <img src="../image/museum/imgi_24_footer_mark_ismsp-gCa7SLmm.png" alt="ISMS-P 인증">
+                                <span>
+                                    인증범위 | 롯데월드 예매 서비스<br>
+                                    유효기간 | 2026.11.18 ~ 2029.11.17
+                                </span>
+                            </div>
+
+                            <div class="cert-item">
+                                <img src="../image/museum/imgi_25_footer_mark_service-Bb-xvGQT.png" alt="한국서비스대상">
+                                <span>
+                                    한국서비스대상 명예의 전당
+                                </span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+                <a href="" id="#top">
+                    <div class="fixed-top">
+                        <svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" style="--iconColor: #111;">
+                            <path d="M1 6L6 1M6 1L11 6M6 1V11.5" stroke="var(--iconColor, #5925ec)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </div>
+                </a>
+
+              
+                
+            </div>
+                
         </footer>
     </div>
 </body>
