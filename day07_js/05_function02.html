@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>function02</title>
+</head>
+<body>
+    <h1>함수의 파라미터와 리턴타입</h1>
+    <!-- 
+        파라미터의 개수는 제한이 없음, 많으면 관리가 힘듦
+        파라미터의 타입도 제한이 없음, 전달된 내용을 그대로 사용
+        파라미터를 넣을 떄 더 조심
+        파라미터의 변수명은 외부 변수명과같아도, 달라도 상관없음
+        return의 유무에 따라 리턴값을 받을 수도 있고, 그냥 종료될 수도 있음
+        return의 위치에 따라 종료시점이 결정
+
+    -->
+    <script>
+        // 일반적으로 변수는 위에 묶어서 먼저 선언
+        let name1 ='홍길동';
+        function callName(name){
+            let myName = "짱구";
+            console.log('파라미터로 받은 > '+name);
+            console.log('함수 내부에 선언된 myName > '+myName); // 인지가능
+            console.log('함수 외부에 선언되어 있는 name > ' +name1); // 인지가능
+            // 함수 호출전에 변수가 인지되어야 가능
+            console.log('함수 외부에 선언된 name2 > ' +name2); // 인지불가능
+
+        }
+        let name2 = "흰둥이";
+        callName("짱아");
+        callName("짱아");
+
+        // return있는 함수
+        function sum(num1, num2){
+            return num1+num2;
+        }
+        let result = sum(10,20);
+        console.log(result);
+        console.log(sum(100,200));
+
+        // 표현식 함수 : react, js 라이브러리 등에서 많이 사용 되는 형식
+        const myFunction = function(param){
+            return `Hello !! myFunction ${param}`;
+        }
+
+        let result2 = myFunction('hong');
+        console.log(result2);
+
+        // 화살표 함수 : arrow function > java 람다식 비슷한 형태
+        // java -> / =>
+        const arrowFunction = (param1, param2) => {
+            return param1 + param2;
+        }
+        let result3 = arrowFunction(1000,2000);
+        console.log(result3);
+
+        // 함수 생성
+        // 파라미터로 이름과 취미를 입력받아서 콘솔에 출력
+        // 홍길동은 독서를 좋아합니다.
+        // function / 표현식 / 화살표 함수
+        
+        // 기본형 함수
+        let name = '홍길동';
+        let hobby = '독서';
+        function call(name, hobby){
+            console.log(`${name}은 ${hobby}를 좋아합니다.`);
+        }
+        call(name, hobby);
+        
+
+        // 표현식
+        const myFunction1 = function(name, hobby){
+            console.log(`${name}은 ${hobby}를 좋아합니다.`);
+        }
+        myFunction1(name, hobby);
+       
+        
+        // 화살표함수
+        const arrowName =(name, hobby) => {
+            console.log(`${name}은 ${hobby}를 좋아합니다.`);
+        }
+        arrowName(name, hobby);
+
+    </script>
+</body>
+</html>

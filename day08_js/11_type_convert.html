@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>type_convert</title>
+</head>
+<body>
+    <h1>타입변환 : type_convert == casting (형변환)</h1>
+    <!-- 
+        문자 > 숫자
+            Number(변환 가능한 숫자로된 문자)
+            parseInt(정수) / parseFloat(실수)
+
+        문자 > bool
+            Boolean("true")
+
+        숫자 > 문자
+            123.toString()
+        bool > 문자
+            String(true)
+
+        숫자 > bool
+            Boolean(1) = true / Boolean(0) = false
+        bool > 숫자
+            Number(true) = 1 / Number(false) = 0
+
+        boolean
+        - 일반적인 데이터의 타입이 존재 => true
+        - 정확히 정의되지 않은 개념은 모두 => false
+          0, 빈문자열("",'',``), underfined, null, NaN
+
+        let str ="abc"
+        if(str)
+    
+    -->
+    <script>
+        let num = 'NaN';
+        console.log(typeof num);
+        //console.log(typeof num.toString());
+
+        if(num){
+            console.log(true);
+
+        } else {
+            console.log(false);
+        }
+    </script>
+</body>
+</html>

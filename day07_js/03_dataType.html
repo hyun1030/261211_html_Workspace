@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dataType</title>
+</head>
+<body>
+    <h2>dataType : 변수나 상수에 할당할 수 있는 값의 종류</h2>
+    <!-- 
+        숫자 : number > 정수, 실수, NaN(Not a Number : 숫자가 아님)
+        문자 : string > "", '', ``
+        불리언 : boolean > true, false
+        객체 : object > 1개 이상의 데이터가 특정한 구조를 가지고 있는 형태
+          - {key : value, key:value} {} : 아무것도 없는 객체도 1개의 객체로 인지
+        배열 : array > [1,2,3,4] java에서의 list와 비슷한 형태
+          - index, length가 있음
+        미지정값 : underfinded > 값이 할당되지 않음
+        알수없는값 : null > 인지가 안됨
+
+    -->
+    <script>
+        let num = 123;
+        let str = "abc";
+        let bool = true;
+        let obj = {
+            name:'hong',
+            age:20,
+            fList:[1,2,3],
+            fobj:{ 
+                key:'value'
+            }
+
+        }
+        let obj2 = new Object(); // js에서 제공하는 내장객체 가능하지만 잘 안씀
+        let arr = [1,2,3,'a',[1,2,3],{key:"value"}];
+        arr = 1; // let은 가능 const 불가능
+        let arr2 = new Array(); // 가능하지만 잘 안씀
+        let undi = undefined; // underfined 키워드 사용가능 / 값을 할당하지 않으면 underfined
+        let ne = null;
+        console.log(typeof num);
+        console.log(typeof str);
+        console.log(typeof bool);
+        console.log(typeof obj);
+        console.log(typeof obj2);
+        console.log(typeof arr);
+        console.log(typeof arr2);
+        console.log(typeof undi);
+        console.log(typeof ne);
+
+        // 기본 자료형 : 값이 메모리에 직접 할당되어 있는 값
+        /*
+            number, boolean, string(참조 자료형-기본자료형으로 사용)
+          - 참조자료형 : 객체, 배열, 함수 같은 주소에 할당되어 있는 값
+          == : 기본자료형에서만 사용 참조자료형에서는 주소가 같은지 확인
+
+          ==(같다) !=(같지않다) > 값만 비교
+          123 == '123' > true
+          === (같다) !==(같지않다) > 값 + 타입 비교
+          123 === '123' > false
+        */
+       let number1=10;
+       let number2='10';
+       console.log(number1 == number2);
+       console.log(number1 === number2);
+    </script>
+</body>
+</html>

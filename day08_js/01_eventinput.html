@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eventinput</title>
+</head>
+<body>
+    <h1>input 객체 가져오기</h1>
+    <!-- 
+        input tag는 속성에 같이 맵핑되어 있음 > vaule
+        <h1>innerText</h1>
+        input > value : 화면에 띄어지자마자 인지되는 요소가 아님 (사용자가 입력해야 인지됨)
+        - checkbox, radio, select > option, textarea...
+        - 사용자가 값을 선택해야지만 가져올 수 있음 (시점의 차이)
+        - 화면에서 입력받는 모든 값은 string
+        - 화면에서 입력받은 값을 숫자로 사용하려면 형변환이 필요함
+        - name > 서버로 보낼 때 변수명으로 사용
+        - id > js에서 요소 구분으로 사용
+    
+    -->
+    <fieldset>
+        <legend>input tag</legend>
+        name : <input type="text" name="name" id="name" placeholder="이름을 입력하세요">
+        age : <input type="text" name="age" id="age" placeholder="나이를 입력하세요"><br>
+        address : <input type="text" name="address" id="addr" placeholder="주소를 입력하세요">
+        <button type="button" onclick="clickEvent()">data input</button>
+    </fieldset>
+    <h1 id="printResult"></h1>
+    <ul id="ul"></ul>
+
+    <script>
+        const name = document.getElementById('name');
+        const age = document.getElementById('age');
+        const address = document.getElementById('addr');
+        console.log(name,age,address);
+
+        function clickEvent(){
+            // 사용자가 입력을 완료하고 버튼을 클릭한 시점
+            console.log(name.value);
+            console.log(name.id);
+            console.log(name.name);
+            console.log(name.value+1); //  string +1 > 12+1=121
+            // age 숫자로 변환 +1 > 출력
+            // Number() : 문자를 숫자로 변환 / parseInt() : 정수 변환
+            let age2 = Number(age.value)+1;
+            console.log(typeof age2);
+
+            document.getElementById('printResult').innerText = 
+            `이름 : ${name.value} (${age2}) : ${address.value}`;
+
+            // ul -> li로 추가하기
+            document.getElementById('ul').innerHTML =
+            `<li>이름 : ${name.value}</li>
+            <li>나이 : ${age.value}</li>
+            <li>주소 : ${addr.value}</li>`;
+
+            // input 처리 후 값 비우기
+            name.value = '';
+            age.value = '';
+            address.value = '';
+
+            // 지운 후 name에 커서 놓기
+            name.focus();
+
+        }
+    </script>
+    
+</body>
+</html>

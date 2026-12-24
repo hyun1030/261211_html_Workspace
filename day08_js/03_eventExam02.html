@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <fieldset>
+        <legend>할인가격 구하기</legend>
+        가격 : <input type="text" id="price">원<br>
+        할인율 : <input type="text" id="rate">%<br>
+        <button id="btn" onclick="moneyClick()">할인가격 계산</button>
+    </fieldset>
+    <!-- 가격과 할인율에 따른 지불금액을 구해주세요 -->
+    <!-- 가격 / 할인율 / 할인금액 / 지불금액 -->
+    <h1 id="printResult"></h1>
+
+    <script>
+        
+        function moneyClick(){
+            const price = document.getElementById('price').value;
+            const rate = document.getElementById('rate').value;
+            const discount = (price * rate) / 100;
+            const total = price - discount;
+
+            document.getElementById('printResult').innerHTML =
+            `가격 : ${price} / 할인율 : ${rate}% / 할인금액 : ${discount}원/ 지불금액 : ${total}원`;
+        };
+    </script>
+    
+</body>
+</html>

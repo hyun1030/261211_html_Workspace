@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exam01</title>
+</head>
+<body>
+    <!-- 
+    버튼을 2개 생성해서 버튼을 클릭할때마다 h1태그에 글자를 출력
+    1번버튼을 클릭하면 파란색 / 2번 버튼 클릭하면 빨간색
+    -->
+    <button onclick="eventFunction11('1번')">1번버튼</button>
+    <button onclick="eventFunction12('2번')">2번버튼</button>
+    <button id="btn3">3번버튼</button>
+    <h1 id="printResult"></h1>
+    <script>
+        const printResult = document.getElementById('printResult');
+        console.log(printResult);
+
+        function eventFunction11(p1){
+            printResult.innerHTML =`<span style = "color:blue">${p1} 버튼 선택 완료</span> `;
+        }
+
+        function eventFunction12(p2){
+            printResult.innerHTML =`<span style = "color:red">${p2} 버튼 선택 완료</span> `;
+        }
+
+        const button = document.getElementById('btn3');
+        console.log(button);
+        button.addEventListener('click', function(){
+        // 처리를 하고 출력 함수명();
+        printResult.innerHTML =`<span style="color: green">3번 버튼 선택완료</span>`;
+        });
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>string</title>
+</head>
+<body>
+    <h1>string : 가장 많이 다루는 데이터 작업</h1>
+    <!-- 
+        java에서의 string 메서드와 거의 유사함
+        - 문자데이터는 index (0부터 시작) 가지고 있음
+        - <br> 개발문자는 문자열 내에서 쓰지 않는 것이 좋음
+        - length : 문자열의 총길이(문자열 내에서 공백(띄어쓰기)도 한글자로 인지)
+        - new String() : 객체 타입으로 선언이 가능 / 잘 쓰지 않음
+    -->
+    <!-- 
+        추출관련 메서드 : substring(), substr(), slice()
+        문자 대체 관련 메서드 : replace(str, old, new) => 제일 처음 인지된 하나만 변경
+        - trim() : 공백제거
+        - charAt(index) / indexOf(str, '문자')
+        - padStart(str, 길이, 채울문자) / padEnd
+          010101-3******
+        - starWith(str,문자) / endWith
+          해당 문자가 str 앞 / 뒤에 존재하는지 확인하는 메서드
+    -->
+    <script>
+        let str ='apple, banana, orange';
+        // substring(start, end), slice(start, end) : start번지부터 end 번지까지 추출 (end 미포함)
+        // substr(start, count)
+        console.log(str.slice(0,5)); // apple
+        console.log(str.slice(7,13)); // banana
+        console.log(str.substr(7,6)); // 7번지부터6개 > banana
+        console.log(str.slice(-6)); // 끝에서부터 추출가능
+        console.log(str.substring(-6)); // 불가능 전체문자를 출력함
+        console.log('------------------------');
+
+        // 변수명. => 그 변수의 자료형에 따라 사용할 수 있는 메서드 목록을 출력해줌
+        // 현 시점에 변수의 타입이 인지되지 않는다면 (any) 메서드를 표시하지 않음
+        let str2 = 'Hello java world~!! java';
+        // replace : 처음 일치하는 값만 변경
+        console.log(str2.replace('java','javascript'));
+
+        // replaceAll : 전체 변경
+        console.log(str2.replaceAll('java','javascript'));
+
+        // replace 정규표현식 가능(RegExp)
+        // /java/옵션 => i(대소문자구분x) g(전체검색) ig
+        console.log(str2.replace(/java/g, 'javascript'));
+
+        let padText ='abc';
+        console.log(padText.padStart(10,'-'));
+        console.log(padText.padEnd(10,'-'));
+
+        // 010101-3****** => 14자리 (기호포함)
+        let rNum = '010101-3123456';
+        let id = rNum.slice(0, rNum.indexOf("-")+2);
+        console.log(id.padEnd(rNum.length,"*"));
+
+        // 성별 : 삼항연산자
+        let id2 = rNum.charAt(rNum.indexOf("-")+1);
+        console.log((id2 === '1' || id2 === '3') ? "남" : "여");  
+        
+        //대소문자 변환 toLowerCase / to UpperCase
+        console.log("ABC".toLowerCase());
+        console.log("abc".toUpperCase());
+        console.log(str.split(","));
+
+
+       
+    </script>
+</body>
+</html>

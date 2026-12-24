@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>event02</title>
+</head>
+<body>
+    <h1>Event02</h1>
+    <!-- 
+        getElementBy**
+        - id : 한 화면에서(document) 유일함 => 유일한 객체로 잡힘
+        - TagName : HTMLCollection 유사배열 들어옴
+        - ClassName : HTMLCollection 유사배열 들어옴
+        document.getElementByTagName('h1')[0]
+
+        querySelector / querySelectiorAll
+        - querySelector : 여러개 있어도 처음 인지되는 1개만 리턴
+        - NodeList 유사배열
+
+        객체인지가 되면 객체의 속성
+        객체.속성명
+    -->
+    <h1>test1</h1>
+    <h1>test2</h1>
+    
+    <script>
+        const h1 = document.querySelectorAll('h1');
+        const h1_2 = document.getElementsByTagName('h1');
+        console.log(h1);
+        console.log(h1_2);
+
+        // alert : 안내문을 띄워주는 창 => 확인버튼
+        // confirm : 확인(true)/취소(false) => return
+        // prompt : 값을 입력받는 input 창을 같이 제공 => return
+
+        // alert('hello')
+        // let ok = confirm('pass?');
+        // if(ok){
+        //     console.log('confirm / true');
+        // } else {
+        //     console.log('confirm / false');
+        // }
+        let pro = prompt("이름을 입력하세요");
+        console.log(pro);
+
+    </script>
+</body>
+</html>

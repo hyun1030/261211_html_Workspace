@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>function04 </title>
+</head>
+<body>
+    <h1>화살표 함수 : arrow Function : ES6 version 부터 사용가능한 함수 정의법</h1>
+    <!-- 
+        가독성이 떨어지나 코드량을 줄일 수 있어서 많이 사용하고 있음
+        표현식 함수와 같이 변수화를 할 수 있음
+    
+    -->
+    <script>
+        const arrowFunc = (p1, p2) => {
+            // 코드 작성
+            return p1+p2;
+        }
+
+        // 리턴만 있을 때 return 키워드는 생략 가능
+        const arrowFunc2 = (p1,p2) => {return p1+p2;}
+        const arrowFunc3 = (p1,p2) => p1+p2;
+
+        console.log(arrowFunc(1,2));
+        console.log(arrowFunc2(1,2));
+        console.log(arrowFunc3(1,2));
+
+        // 리턴값이 없을 때
+        const arrowFunc4 = (p1,p2) =>{
+            console.log(p1+p2);
+        }
+        arrowFunc4(1,2);
+
+        // 처리구문이 1줄이여서 가능한 케이스
+        const arrowFunc5 =(p1,p2) =>console.log(p1+p2);
+        arrowFunc5(10,20);
+        
+        // 파라미터가 1개이면 () 생략 가능
+        const arrowFunc6 = p1 => console.log(p1+"입니다.");
+        arrowFunc6(100);
+    </script>
+    
+</body>
+</html>

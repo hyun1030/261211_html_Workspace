@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>alert</title>
+</head>
+<body>
+    <!--
+        alert : 안내문을 띄워주는 창 => 확인버튼
+        confirm : 확인(true)/취소(false) => return
+        prompt : 값을 입력받는 input 창을 같이 제공 => return
+    
+    -->
+    <!-- 
+        confirm 창을 띄워 확인버튼을 누르면 printResult 영역에
+        확인버튼 클릭! / 취소버튼 클릭! 문구 출력 
+    -->
+    <h1 id="printResult"></h1>
+    <script>
+        let con = confirm('ok?');
+        if(con){
+            console.log('confirm / true');
+            document.getElementById('printResult').innerText =
+            `확인버튼 클릭`;
+        } else {
+            console.log('confirm / false');
+            document.getElementById('printResult').innerText =
+            `취소버튼 클릭`;
+        }
+
+        // 삼항연산자
+        let ok = confirm('ok?');
+        document.getElementById('printResult').innerText =
+        ok ? '확인버튼 클릭!!' : `취소버튼 클릭!!`;
+
+    </script>
+</body>
+</html>

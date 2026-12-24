@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>let</title>
+</head>
+<body>
+    <h1 class="abc" id="h1">자바스크립트 변수 사용</h1>
+    <!-- 
+        변수 : 값을 담고 있는 메모리 공간을 이름 / 할당
+        java => 자료형 변수명 = 값;
+        자바스크립트는 자료형이 없음
+        변수안에 들어갈 값의 제한이 없음
+
+        변수의 사용범위에 따라 : var, let, const
+        - var : 중복선언이 가능함 재할당 가능
+          var name = '홍길동'; > 선언
+          var name = '짱구'; 
+          name = 'kim'; > 재할당 (선언된 변수에 다른 값을 넣는 것)
+          ES6 ver 이후 권장하지 않음
+
+        - let : java에서의 일반 지역변수 개념
+          중복 선언 불가능, 재할당 가능
+          let name = '홍길동'; 
+          let name = 'kim'; => error 
+
+        - const : 객체, 함수, 참조, 규칙 정의 시 사용 (고정된 값을 사용할 때)
+          중복선언 불가능, 재할당 불가능
+        
+        변수의 사용범위 (scope : 스코프) {  }
+        {  }를 벗어나면 메모리에서 사라짐
+        
+        호이스팅: import 처럼 변수나 함수를 미리 선언부에 호출
+
+        자바스크립트에서의 문자 표현
+        " ", ' ', ` `(백틱) => 섞이면 안됨
+        - html에서 속성 값을 표현할 때 => ""
+        "<h1 class="abc" id="h1">자바스크립트 변수 사용</h1>" => x
+        '<h1 class="abc" id="h1">자바스크립트 변수 사용</h1>' => o
+        `<h1 class="abc" id="h1">자바스크립트 변수 사용</h1>` => o
+
+        "",'' => 문자열 '텍스트' + 변수 / '텍스트', 변수
+        `` => 값, 변수  `텍스트 ${변수}` => 값과 변수를 같이 사용
+        
+        자바스크립도 변수 선언 시 카멜케이스 사용 camelCase / sql underline_case
+
+
+
+
+    -->
+    <script>
+        var name="hong";
+        console.log(name);
+
+        var name="kim";
+        console.log(name);
+
+        let num = 10;
+        // let num = 20; // 중복 선언 불가능
+        console.log("숫자 : "+num); // + => 연결연산자
+        console.log("숫자 : ",num); // , => 띄어쓰기 한칸
+        console.log(`숫자 : ${num}`); // ${변수명}
+
+
+        const number = 100;
+        // number = 200 ; // error 재할당 불가
+        console.log(number);
+
+        let age;
+        console.log(age); // undefined
+
+        // const 재할당이 불가능하기 때문에 선언만 하지는 않음 
+        // const age;
+
+        // let var const 기호 없이 변수 사용이 가능
+        // 전역모드
+        // 브라우저 환경에서 window.firstName 프로퍼티로 등록 됨
+        // 함수 내부에서 값을 넣었더라도 함수 밖 어디서든 접근 가능
+        // ES6 ver. 이후부터 엄격모드 적용 (referenceError 발생)
+        firstName = 'kim';
+        console.log(firstName);
+
+        // typeof : 변수와 타입을 확인
+        console.log(typeof number); // number
+        console.log(typeof name); // string
+    </script>
+    <script src="01_script.js"></script>
+    <script>
+        // 모든 스크립트는 연결되어있음 한페이지 안에서
+        console.log(name);
+         
+        // 외부 스크립트와 내부 스크립트에 변수명 충돌 가능
+        console.log(number1); // 외부스크립트 변수 호출
+        console.log(number2); // 외부스크립트 변수 호출
+
+    </script>
+</body>
+</html>

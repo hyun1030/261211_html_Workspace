@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exam</title>
+</head>
+<body>
+    <!-- 
+        이름, 국어, 영어, 수학 점수를 입력받아 계산버튼을 클릭하면
+        합계, 평균, 평균이 80점 이상이면 합격 / 아니면 불합격
+
+        국어, 영어, 수학 점수가 문자거나 비었거나 0~100 사이의 값이 아니라면
+        alert창을 띄워 안내
+    
+    -->
+    <fieldset>
+        <legend>성적표</legend>
+        이름 : <input type="text" id="name" placeholder="이름입력"><br>
+        국어 : <input type="text" id="kor" placeholder="국어점수입력"><br>
+        영어 : <input type="text" id="eng" placeholder="영어점수입력"><br>
+        수학 : <input type="text" id="math" placeholder="수학점수입력"><br>
+        <button onclick="choiceBtn()">확인</button>
+    </fieldset>
+    <h1 id="pr"></h1>
+
+    <script>
+        const name = document.getElementById('name');
+        const kor = document.getElementById('kor');
+        const eng = document.getElementById('eng');
+        const math = document.getElementById('math');
+
+        function choiceBtn(){
+
+            let sum = Number(kor.value) + Number(eng.value) + Number(math.value);
+            let avg = (sum / 3).toFixed(2);
+     
+            document.getElementById('pr').innerHTML =
+            `이름 : ${name.value}
+            국어 : ${kor.value}
+            영어 : ${eng.value}
+            수학 : ${math.value}
+            합계 : ${sum}
+            평균 : ${avg}`;
+
+            // 평균이 80점 이상이면 합격 / 아니면 불합격
+            const result = avg >= 80 ? "합격" : "불합격";
+            if (avg >= 80) {
+            console.log(`${result}`);
+            } else {
+            console.log(`${result}`);
+            }
+
+            
+            // 국어, 영어, 수학 점수가 문자거나, 비었거나, 0~100 사이의 값이 아니라면 alert창을 띄워 안내
+            if( Number(kor.value) > 100 ||  Number(kor.value) == "" || kor.value.toString() == 'NaN'){
+                alert('국어 점수 다시 입력');
+                document.getElementById('kor').focus();
+                
+
+            } else if(Number(eng.value) > 100 || Number(eng.value) == "" || eng.value.toString() == 'NaN'){
+                alert('영어 점수 다시 입력');
+                document.getElementById('eng').focus();
+
+            } else if(Number(math.value)> 100 || Number(math.value) == "" || math.value.toString() == 'NaN'){
+                alert('수학 점수 다시 입력');
+                document.getElementById('math').focus();
+            }
+
+        }
+
+        
+
+    </script>
+    
+</body>
+</html>

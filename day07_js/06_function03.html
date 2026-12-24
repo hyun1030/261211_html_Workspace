@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>function03</title>
+</head>
+<body>
+    <h1>함수 내 호출</h1>
+    <!-- 함수 안에서 함수를 호출 -->
+    <script>
+        function sumFunc(p1,p2) {
+            return p1+p2;
+            
+        }
+        function subFunc(p1,p2) {
+            // sumFunc 호출
+            console.log(sumFunc(p1,p2));
+            return p1 - p2;
+
+        }
+        let result = subFunc(10,20);
+        console.log(result);
+
+        function fun1(p1,p2) {
+            return p1+p2;
+        }
+        function fun2(p1,p2) {
+            return fun1(p1,p2);
+        }
+        function fun3(p1,p2) {
+            return fun2(p1,p2);
+        }
+        let result2 = fun3(1,2);
+        console.log(result2);
+    </script>
+</body>
+</html>

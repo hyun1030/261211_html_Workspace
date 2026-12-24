@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>event</title>
+</head>
+<body>
+    <h1>event : 전역객체로서 모든 태그에 객체를 참조시킬 수 있다</h1>
+    <!-- 
+        event : a 또는 button 태그에 이벤트를 참조시켜 클릭에 대한 반응으로 
+        기대할 수 있는 구조를 만드는게 일반적
+        - type="button" 일반 버튼을 이용하여 이벤트를 참조시킴
+        - a 태그는 href 속성에 의해 자체적으로 이동(동기화 방식)이 구현되어 있음
+        - a 태그에 이벤트를 부여할 때는 별도의 이동을 막는 코드가 필요
+
+        - 이벤트 부여하는 방법에는 크게 3가지로 구분
+        - 각자 목적과 작동 방식이 조금씩 다름
+
+        - html 화면의 영역을 document영역 (객체)라고 부름
+        - DOM(document Object Model) : 문서 객체 모델
+        - tag => html element 
+        - 속성 => html attribute
+        - <h1>내부글자</h1> => 태그 내부의 일반 텍스트를 => textnode / element innerText
+        - <div><span>이용문의</span></div> => element innerHTML
+
+        property
+        - innerText : element 내부 글자
+        - innerHTML : element 내부 태그요소
+        - getElementBy** / Id / TagName / className
+        HTMLCollection 객체로 가져오게 됨
+        - querySelector('css의 선택자')
+          .(클래스) #(아이디) tagName
+          해당 요소를 가져올때 사용
+          NodeList 객체로 가져오게 됨
+
+    
+    -->
+    <button onclick="eventFunction()">클릭해주세요(1번버튼)</button>
+    <button onclick="eventFunction2('2번')">클릭해주세요(2번버튼)</button>
+    <button onclick="eventFuction3('3번')">클릭해주세요(3번버튼)</button>
+    <button id="button">클릭해주세요(4번버튼)</button>
+    <button id="btn">클릭해주세요(5번버튼)</button>
+
+    <h1 id="printResult"></h1>
+    <script>
+        // 방법1. 버튼에 속성으로 onclick 이벤트를 달아주는 방법 > 하나의 이벤트만 등록가능
+        // 방법2. EventListener를 다는 방법 > 여러개 이벤드 등록 가능
+        // 방법3. 객체를 가져와서 객체에 onclick 이벤트를 다는 방법
+
+        // 글자가 나와야하는 h1태그 요소를 인지
+        const printResult = document.getElementById('printResult');
+        console.log(printResult);
+
+        const buttonTag = document.getElementsByTagName('button');
+        console.log(buttonTag); // 버튼 태그 전부 4개
+        
+        // id="btn" 인 객체 인지
+        const btn = document.getElementById('btn');
+        btn.onclick = function(){
+            printResult.innerText = 'btn 선택완료';
+        }
+        
+        
+        // 방법2
+        const button = document.getElementById('button');
+        console.log(button);
+        button.addEventListener('click', function(){
+            // 처리를 하고 출력 함수명();
+            printResult.innerText ='button Click!!';
+        });
+
+        // 함수 안에서 함수 호출 invoke => () 없음
+        // button.addEventListener('click',eventFunction); // ()가 있으면 호출이 안됨
+
+        // const printResult2 = document.querySelector('#printResult');
+        // console.log(printResult2);
+        function eventFuction3(p1){
+            printResult.innerHTML = `<span style="color: red">${p1}버튼을 클릭했습니다</span>`;
+        }
+
+
+        function eventFunction2(p1){
+            printResult.innerText= p1 +' 버튼을 클릭했습니다.';
+        }
+
+        function eventFunction(){
+            // printResult 객체에 '버튼을 클릭했습니다.' 라는 글자를 출력
+            printResult.innerText='버튼을 클릭했습니다.';
+        }
+    </script>
+</body>
+</html>
